@@ -1,0 +1,19 @@
+{
+  "entry": "run_benchmark.py",
+  "args": [
+    "--method",
+    "model-eval",
+    "--model",
+    "internvl3_5",
+    "--model-path",
+    "${MODEL_PATH}",
+    "--w-bits",
+    "16",
+    "--a-bits",
+    "16",
+    "--output-dir",
+    "outputs/internvl3_5/model-eval/w16a16",
+    "--gpu",
+    "${GPU_IDS}"
+  ]
+}

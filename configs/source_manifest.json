@@ -1,0 +1,560 @@
+[
+  {
+    "path": "methods/MQuant/vision_quant/gptq/qwen3vl.py",
+    "source": "MQuant-gptq/gptq/qwen3vl.py",
+    "source_sha256": "ae1cacf8e489276694e705370723fa11502604f4f52d29c7ac7476741bf1035d",
+    "release_sha256": "ae1cacf8e489276694e705370723fa11502604f4f52d29c7ac7476741bf1035d"
+  },
+  {
+    "path": "methods/MQuant/vision_quant/gptq/gptq.py",
+    "source": "MQuant-gptq/gptq/gptq.py",
+    "source_sha256": "eaa4993d086ff845b36db435315e073e68467f6e98856b3518f9ac9be478dab0",
+    "release_sha256": "eaa4993d086ff845b36db435315e073e68467f6e98856b3518f9ac9be478dab0"
+  },
+  {
+    "path": "methods/MQuant/vision_quant/gptq/quant.py",
+    "source": "MQuant-gptq/gptq/quant.py",
+    "source_sha256": "211528568b962b868d20fc58b55200b615f41ebd9f36b4d2d7e4a196a095ea5a",
+    "release_sha256": "211528568b962b868d20fc58b55200b615f41ebd9f36b4d2d7e4a196a095ea5a"
+  },
+  {
+    "path": "methods/MQuant/vision_quant/gptq/LICENSE",
+    "source": "MQuant-gptq/gptq/LICENSE",
+    "source_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "release_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "path": "methods/MQuant/vision_quant/noisyquant.py",
+    "source": "MQuant-noisyquant/NoisyQuant/qwen3vl.py",
+    "source_sha256": "86e1be68b42071ccfaff052361a3352535910a8a87d9468b07a64f567a7cbdab",
+    "release_sha256": "9822bbb2472c13c7a7f8db381011c84688dceb29445239f65c50bdf082d7d35c"
+  },
+  {
+    "path": "methods/MQuant/vision_quant/LICENSE-NoisyQuant",
+    "source": "MQuant-noisyquant/NoisyQuant/LICENSE",
+    "source_sha256": "68131146bc7466153fe0ad039fcdbf90b76fcaf161f9a4cc8eb4004c6ee1494e",
+    "release_sha256": "68131146bc7466153fe0ad039fcdbf90b76fcaf161f9a4cc8eb4004c6ee1494e"
+  },
+  {
+    "path": "methods/MQuant/vision_quant/smoothquant.py",
+    "source": "MQuant-revise/smoothquant/smoothquant/qwen3vl.py",
+    "source_sha256": "36186f854ebeb2d276a7a864e206114387af215ffb739f4d53b2753dc9ea4214",
+    "release_sha256": "b89ed68fe126b96399c2ce73d845f138ccfdf3c4ef0e1cf06a88c425f4d2e437"
+  },
+  {
+    "path": "methods/MQuant/vision_quant/LICENSE-SmoothQuant",
+    "source": "MQuant-revise/smoothquant/LICENSE",
+    "source_sha256": "461e568b2ba8b2d9ab6a055746590a5bd2d030211dd751acba01cdf78511c06d",
+    "release_sha256": "461e568b2ba8b2d9ab6a055746590a5bd2d030211dd751acba01cdf78511c06d"
+  },
+  {
+    "path": "methods/MQuant/coco_calibration.py",
+    "source": "MQuant/coco_calibration.py",
+    "source_sha256": "bf994b880f97ec949a854f05cf94431c808afb3693eb482aa43ba7e4c7e192f6",
+    "release_sha256": "bf994b880f97ec949a854f05cf94431c808afb3693eb482aa43ba7e4c7e192f6"
+  },
+  {
+    "path": "scripts/track3_compute_gain.py",
+    "source": "MBQ/track3_compute_gain.py",
+    "source_sha256": "c15786c143e7854cd36479bd30802fe6ab73675e533b76aebca244fe38663553",
+    "release_sha256": "2e7a31e66f7c3d0a9456231500400fc20854c8bf4725704aab97805a71f7c411"
+  },
+  {
+    "path": "deployment/e2e/algorithm_checkpoint_v1.py",
+    "source": "qwen3vl_e2e_kernel_bench/algorithm_checkpoint_v1.py",
+    "source_sha256": "f632a97c657dfbf1667f2710bcf515c2154c7076ba10dd284cd0bd9241f86863",
+    "release_sha256": "f632a97c657dfbf1667f2710bcf515c2154c7076ba10dd284cd0bd9241f86863"
+  },
+  {
+    "path": "deployment/e2e/audit_mquant_signed.py",
+    "source": "qwen3vl_e2e_kernel_bench/audit_mquant_signed.py",
+    "source_sha256": "6ed5030f82cb55e5b5cdcf9cf2d0db4fe84f36af4d0c3ec61b8082d241807f00",
+    "release_sha256": "35a22ae68b3dca0ce763dd7712de4b2917380b6dda648ac9ef7d73bda7a08489"
+  },
+  {
+    "path": "deployment/e2e/benchmark.py",
+    "source": "qwen3vl_e2e_kernel_bench/benchmark.py",
+    "source_sha256": "1f8e77aa523401c69987f2783a2a723ae6c6f2bda5ee6ecb85cfa671030a8e90",
+    "release_sha256": "202f135ff06a8015a363989ec8a3ec493086258b04bc0e48674ddadb2eade741"
+  },
+  {
+    "path": "deployment/e2e/benchmark_decode_optimization.py",
+    "source": "qwen3vl_e2e_kernel_bench/benchmark_decode_optimization.py",
+    "source_sha256": "7212225edde18ef3bb3d6ecbde5c52fe335c23c6530b26772d0a0ac88cb367cf",
+    "release_sha256": "d4ecff98dff9385e52dc34929f977af453a810f99f355dd5e09c052691b8920c"
+  },
+  {
+    "path": "deployment/e2e/benchmark_masquant_mquant.py",
+    "source": "qwen3vl_e2e_kernel_bench/benchmark_masquant_mquant.py",
+    "source_sha256": "e455c4db971f94c496092c44ac76cc1c823be669f302285b6811e15905a4534d",
+    "release_sha256": "9ed571cb8684e44ff8a7464967b2800ddd495e014a2af8c390960fcde0f2793c"
+  },
+  {
+    "path": "deployment/e2e/benchmark_signed_unified.py",
+    "source": "qwen3vl_e2e_kernel_bench/benchmark_signed_unified.py",
+    "source_sha256": "6b9f9a3162c56cf52c46837df10b922ceb504cb5f58c2400f55e8f13c9ad9521",
+    "release_sha256": "430f76327a8b6c14989f6e9970db8586c2b647e34aaf1f902e3e37c3b0124aa8"
+  },
+  {
+    "path": "deployment/e2e/calibrate_masquant_cmc.py",
+    "source": "qwen3vl_e2e_kernel_bench/calibrate_masquant_cmc.py",
+    "source_sha256": "e65d719d3a11c4dde97c8c38f89af7c28e065503c8a0be0a5dabac9733d0fbf0",
+    "release_sha256": "1222c8d454ffb2d1fd8e65efab6ae4d2b11fb5a4e197207c584d728d9c8f8ea2"
+  },
+  {
+    "path": "deployment/e2e/checkpoint.py",
+    "source": "qwen3vl_e2e_kernel_bench/checkpoint.py",
+    "source_sha256": "9960b49a9c638e0ea04e99499c2163ad069cbd1daf68bc67d22cd20d6f6cc6bc",
+    "release_sha256": "9960b49a9c638e0ea04e99499c2163ad069cbd1daf68bc67d22cd20d6f6cc6bc"
+  },
+  {
+    "path": "deployment/e2e/corrected_affine_quant.py",
+    "source": "qwen3vl_e2e_kernel_bench/corrected_affine_quant.py",
+    "source_sha256": "4f14ad345636e970f8e2795b92b445da4bdf82e8e5196ae96c4f626b48ab7f37",
+    "release_sha256": "4f14ad345636e970f8e2795b92b445da4bdf82e8e5196ae96c4f626b48ab7f37"
+  },
+  {
+    "path": "deployment/e2e/datasets.py",
+    "source": "qwen3vl_e2e_kernel_bench/datasets.py",
+    "source_sha256": "170848df958f152fa271d93d0d5ff2cec5689bc79aab16d1d90c33ee9adafc79",
+    "release_sha256": "4674fdae292e6ed84416689da5fdc260ecbd5913281592cc5cfdfdb0cc427dba"
+  },
+  {
+    "path": "deployment/e2e/export_masquant_split_checkpoint.py",
+    "source": "qwen3vl_e2e_kernel_bench/export_masquant_split_checkpoint.py",
+    "source_sha256": "06d8045fc0c370e0973dc9d10a75d7b64a40b5fdab01c3c5fe4fefe0a78b15ec",
+    "release_sha256": "06d8045fc0c370e0973dc9d10a75d7b64a40b5fdab01c3c5fe4fefe0a78b15ec"
+  },
+  {
+    "path": "deployment/e2e/export_mquant_signed_gptq.py",
+    "source": "qwen3vl_e2e_kernel_bench/export_mquant_signed_gptq.py",
+    "source_sha256": "e3f5098e4aae0cc04262513cfc1cc7758725cc8b07daa6f0000097d6aef25bc3",
+    "release_sha256": "dadcf9fe06993ad3d9fb38c36c16c53827fcc4e1d02d65f9611e6d498a9ff651"
+  },
+  {
+    "path": "deployment/e2e/fused_decode.py",
+    "source": "qwen3vl_e2e_kernel_bench/fused_decode.py",
+    "source_sha256": "4689427ba37f0b6ec472b4146fc0a1aab0d6147c2c86108f651baaa43fbd1054",
+    "release_sha256": "4689427ba37f0b6ec472b4146fc0a1aab0d6147c2c86108f651baaa43fbd1054"
+  },
+  {
+    "path": "deployment/e2e/fused_decode_runtime.py",
+    "source": "qwen3vl_e2e_kernel_bench/fused_decode_runtime.py",
+    "source_sha256": "c5863e76dbae46fa103e9b1c52a528180df5acc42cc82a06ba4d775330f696f8",
+    "release_sha256": "0bbd12b93336b01fca0c25492a06555b72ad2a353db9abc4370b423d38db0905"
+  },
+  {
+    "path": "deployment/e2e/fused_masquant_decode_runtime.py",
+    "source": "qwen3vl_e2e_kernel_bench/fused_masquant_decode_runtime.py",
+    "source_sha256": "2050a62bc9d189ed9fd346c9d67cfadf4f7a5cc9e566440da30cebb8020cffc2",
+    "release_sha256": "2623f3b6120f120fb1a36bd37d198f66572efdd41777d073a22c736d2c2d8673"
+  },
+  {
+    "path": "deployment/e2e/graph_decode_runner.py",
+    "source": "qwen3vl_e2e_kernel_bench/graph_decode_runner.py",
+    "source_sha256": "69da7f7983650d75ea2cb0df292856e41ff50b271b55ac71362eb9dfee04b7a4",
+    "release_sha256": "69da7f7983650d75ea2cb0df292856e41ff50b271b55ac71362eb9dfee04b7a4"
+  },
+  {
+    "path": "deployment/e2e/masquant_decode.py",
+    "source": "qwen3vl_e2e_kernel_bench/masquant_decode.py",
+    "source_sha256": "9614408336bee5661a0dc1f65dec7949efddb1e6d23d57a4c40ffcc88d210db3",
+    "release_sha256": "9614408336bee5661a0dc1f65dec7949efddb1e6d23d57a4c40ffcc88d210db3"
+  },
+  {
+    "path": "deployment/e2e/masquant_optimized_runtime.py",
+    "source": "qwen3vl_e2e_kernel_bench/masquant_optimized_runtime.py",
+    "source_sha256": "4e521be08776a703f68fadd5c67c01c3c4682d2a37aa8415a53612d39fbbaec7",
+    "release_sha256": "720a8618a7747139848688c821c735144235596c69a992758a9f9ec56eadd9ed"
+  },
+  {
+    "path": "deployment/e2e/masquant_prefill_kernels.py",
+    "source": "qwen3vl_e2e_kernel_bench/masquant_prefill_kernels.py",
+    "source_sha256": "c00461e1692babba59f2e1fc400aa2e28302d9ce00ea445b5c2a8c8c9a1d4db3",
+    "release_sha256": "c00461e1692babba59f2e1fc400aa2e28302d9ce00ea445b5c2a8c8c9a1d4db3"
+  },
+  {
+    "path": "deployment/e2e/masquant_w8a8_backend.py",
+    "source": "qwen3vl_e2e_kernel_bench/masquant_w8a8_backend.py",
+    "source_sha256": "161bf4c98913dafef79ddf1f456c1817886a42ca6f90ff3bb5138b7e4f8fe3a1",
+    "release_sha256": "62463e2b84eb4c85bfaed69297987ee8e6c4fc3b91087fe4e42eb08279af0030"
+  },
+  {
+    "path": "deployment/e2e/methods.py",
+    "source": "qwen3vl_e2e_kernel_bench/methods.py",
+    "source_sha256": "a85975a544f04208928db7720bc8d5c58c01222d82d457d9a8bc5d5c08278b37",
+    "release_sha256": "a85975a544f04208928db7720bc8d5c58c01222d82d457d9a8bc5d5c08278b37"
+  },
+  {
+    "path": "deployment/e2e/modality_routing.py",
+    "source": "qwen3vl_e2e_kernel_bench/modality_routing.py",
+    "source_sha256": "bea2cb80f5d2a594ae52d868c9a6e2ed55fa6ea57c3e23350c3c8391bf09777e",
+    "release_sha256": "bea2cb80f5d2a594ae52d868c9a6e2ed55fa6ea57c3e23350c3c8391bf09777e"
+  },
+  {
+    "path": "deployment/e2e/mquant_activation_reference.py",
+    "source": "qwen3vl_e2e_kernel_bench/mquant_activation_reference.py",
+    "source_sha256": "8c94c075102281b4c405a26e63801192606de3d9e0470b6de483a67eb436dc94",
+    "release_sha256": "8c94c075102281b4c405a26e63801192606de3d9e0470b6de483a67eb436dc94"
+  },
+  {
+    "path": "deployment/e2e/mquant_signed_backend.py",
+    "source": "qwen3vl_e2e_kernel_bench/mquant_signed_backend.py",
+    "source_sha256": "b496ac9b77c17202fe1dcff0f8fdfa496b9b65b8ca2195b9d7e27a2ad66196ce",
+    "release_sha256": "151cf74072db3d71f7fdb5d66ce45e4a3216bbdab6fbec56c46a8cb0b0eef052"
+  },
+  {
+    "path": "deployment/e2e/mquant_w8a8_backend.py",
+    "source": "qwen3vl_e2e_kernel_bench/mquant_w8a8_backend.py",
+    "source_sha256": "7ee600d15c97935aa133b243203de7554f8c7fa731a1c4c3c509f98845d9fded",
+    "release_sha256": "2ec3c0bcde7db6e69b50e04fdc3873e5f6b00beff8f2809e7e23895c5152dcf4"
+  },
+  {
+    "path": "deployment/e2e/pack_calibrated_checkpoint.py",
+    "source": "qwen3vl_e2e_kernel_bench/pack_calibrated_checkpoint.py",
+    "source_sha256": "cf1f5b2ed042af78a6eb6f4a6d3f525c100e9ee704964391a4d9895667fe42dd",
+    "release_sha256": "cf1f5b2ed042af78a6eb6f4a6d3f525c100e9ee704964391a4d9895667fe42dd"
+  },
+  {
+    "path": "deployment/e2e/prepare_checkpoint.py",
+    "source": "qwen3vl_e2e_kernel_bench/prepare_checkpoint.py",
+    "source_sha256": "715fa5dc0808f987a756eb19d228c2ac528cd58289b3f741349047befd30a566",
+    "release_sha256": "75753e2173be8b302ce49198947b83a54ed44082cbd5328fee401176c35993ad"
+  },
+  {
+    "path": "deployment/e2e/prepare_masquant_mquant_checkpoint.py",
+    "source": "qwen3vl_e2e_kernel_bench/prepare_masquant_mquant_checkpoint.py",
+    "source_sha256": "091c541e2c3ec057f29e73c971e1cfb5b37b1129c44096950463099ed6dbb132",
+    "release_sha256": "15d2d4f0a6e0f5574f705356af123ff641a4e570e1e010b28f0a1f4ab5858d04"
+  },
+  {
+    "path": "deployment/e2e/report_signed_unified.py",
+    "source": "qwen3vl_e2e_kernel_bench/report_signed_unified.py",
+    "source_sha256": "ee643896fab347b4f3ed8e461c550dfe783fe57cc4e2a81de120a4c75df4eaba",
+    "release_sha256": "e9a1da5f18ea7129161eac56df466f1b9446ca95646c01d3050d157a525a4df9"
+  },
+  {
+    "path": "deployment/e2e/runtime.py",
+    "source": "qwen3vl_e2e_kernel_bench/runtime.py",
+    "source_sha256": "0971258dd5b3ec7d6cbe30a4c6e02f536b7391acca74abdb4cd1bb71ba610507",
+    "release_sha256": "0971258dd5b3ec7d6cbe30a4c6e02f536b7391acca74abdb4cd1bb71ba610507"
+  },
+  {
+    "path": "deployment/e2e/track5_backend.py",
+    "source": "qwen3vl_e2e_kernel_bench/track5_backend.py",
+    "source_sha256": "69f40d6227033d5a21add0e774993111f705f312aa9db8c72dad57919477e367",
+    "release_sha256": "15b5cd4a25e49b7fd7defc152d77a3b668d29e4044a390c5bb24fa0a279f09fc"
+  },
+  {
+    "path": "deployment/e2e/w8a8_m1_dp4a.py",
+    "source": "qwen3vl_e2e_kernel_bench/w8a8_m1_dp4a.py",
+    "source_sha256": "bd4606f2c5f31d834718938d4faea2980798e235525e501022ee635e040911e6",
+    "release_sha256": "bd4606f2c5f31d834718938d4faea2980798e235525e501022ee635e040911e6"
+  },
+  {
+    "path": "deployment/e2e/__init__.py",
+    "source": "qwen3vl_e2e_kernel_bench/__init__.py",
+    "source_sha256": "b3ca083676dcef72fc7fe87cb20b49bc999d710ed558d7e9c5e1914dc39c244d",
+    "release_sha256": "537cd72537059baa8aeaccdaac1476dc37543f5ed96210e022936106c945e9a0"
+  },
+  {
+    "path": "deployment/e2e/w8a8_m1_dp4a_kernel.cu",
+    "source": "qwen3vl_e2e_kernel_bench/w8a8_m1_dp4a_kernel.cu",
+    "source_sha256": "a08fd7dad2d9c2406e7ebd33606f5ab3c4909d03839d38473a4c9f31582e995b",
+    "release_sha256": "a08fd7dad2d9c2406e7ebd33606f5ab3c4909d03839d38473a4c9f31582e995b"
+  },
+  {
+    "path": "deployment/e2e/fused_decode_kernel.cu",
+    "source": "qwen3vl_e2e_kernel_bench/fused_decode_kernel.cu",
+    "source_sha256": "ac9a7086cc392929afc59e6ab729eae466b02a4f6ec0e611825051ab7b945544",
+    "release_sha256": "ac9a7086cc392929afc59e6ab729eae466b02a4f6ec0e611825051ab7b945544"
+  },
+  {
+    "path": "deployment/e2e/masquant_decode_kernel.cu",
+    "source": "qwen3vl_e2e_kernel_bench/masquant_decode_kernel.cu",
+    "source_sha256": "3b1d9e3bff938e150062d257c18687ed3524bbb76da2e2112ddf7079fce698dd",
+    "release_sha256": "3b1d9e3bff938e150062d257c18687ed3524bbb76da2e2112ddf7079fce698dd"
+  },
+  {
+    "path": "deployment/e2e/mquant_signed_kernel.cu",
+    "source": "qwen3vl_e2e_kernel_bench/mquant_signed_kernel.cu",
+    "source_sha256": "1cbfb39ef90be1d0b8a18162526055ed2ca67bc3f94f0d0b89958b9cddb901aa",
+    "release_sha256": "1cbfb39ef90be1d0b8a18162526055ed2ca67bc3f94f0d0b89958b9cddb901aa"
+  },
+  {
+    "path": "paper_results/track5_e2e/rebuttal_table.csv",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/rebuttal_table.csv",
+    "source_sha256": "2a7562167d2d9c6023c4f34863a14adb883eb20e60596c088184df6964b5f9a1",
+    "release_sha256": "9482883b3c4dcc46c5aea32e45c9ec3a7f7feedcdee9aa17c3eccd16264b0f7e"
+  },
+  {
+    "path": "paper_results/track5_e2e/verification.json",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/verification.json",
+    "source_sha256": "05c597d14ab77e6dc9b721e66a7c81547947701a0e7f344c7b5026ff8ccb9171",
+    "release_sha256": "05c597d14ab77e6dc9b721e66a7c81547947701a0e7f344c7b5026ff8ccb9171"
+  },
+  {
+    "path": "paper_results/track5_e2e/formal/results.json",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/formal/results.json",
+    "source_sha256": "147dc6a8622c58e0c77b1c4b53cec63034b25bb3efd3b912e9143540d1edfb30",
+    "release_sha256": "147c0af8b6cdd6e2cbc542b8666bc1d3b8bfcf28b545ed9e172f77b1c39bb00f"
+  },
+  {
+    "path": "paper_results/track5_e2e/formal/runs.jsonl",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/formal/runs.jsonl",
+    "source_sha256": "a4081915d5975a39d5a229215cf6f449c634e9fe66bf890319d5acf787c29377",
+    "release_sha256": "a4081915d5975a39d5a229215cf6f449c634e9fe66bf890319d5acf787c29377"
+  },
+  {
+    "path": "paper_results/track5_e2e/paired/results.json",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/paired/results.json",
+    "source_sha256": "04dbda0f430f12da43e520e2da7a3c33c4c7b0520ca721609391540953ffb3c1",
+    "release_sha256": "08c2022e1881614df4f822f1209daa12a7346db69d5f7a8dbf741a2e78415ea1"
+  },
+  {
+    "path": "paper_results/track5_e2e/paired_deltas.csv",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/paired_deltas.csv",
+    "source_sha256": "1fa3cc17beeaf17522a8843cccf42ffda7c35065ec622aebab7d329527fe4817",
+    "release_sha256": "2c89a343bf63ba8dfc59a509f747b2a818b8e198f560a0abad7bfd8890a11ef9"
+  },
+  {
+    "path": "paper_results/track5_e2e/formal_paired_deltas.csv",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/formal_paired_deltas.csv",
+    "source_sha256": "da5f27923b1dea7418df5db6a320c9ea23a0bdefafa378b4290bcb80aaa3d082",
+    "release_sha256": "0e2a198518159afe5900a48597e391eaf61568270bda1d43715e5991f11aa61a"
+  },
+  {
+    "path": "paper_results/track5_e2e/cache_text_differences.csv",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/cache_text_differences.csv",
+    "source_sha256": "aaea1450f191c195bb6eb58eb0028c056808ddb1221c79d7c062742280adf7f1",
+    "release_sha256": "cc5460cb4d22a32ee8274eaa9e5cc4aeb31e49418842c0fac9b23c83caf20fb2"
+  },
+  {
+    "path": "paper_results/track5_e2e/gpu_precheck.csv",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/gpu_precheck.csv",
+    "source_sha256": "b3949083dc8fbc7baa56b7bc75e54bbbe93494fea23aaab796250d1122236148",
+    "release_sha256": "b3949083dc8fbc7baa56b7bc75e54bbbe93494fea23aaab796250d1122236148"
+  },
+  {
+    "path": "paper_results/track5_e2e/gpu_postcheck.csv",
+    "source": "qwen3vl_e2e_kernel_bench/results/formal_signed_mquant_all5_a800_gpu0_lock1095_20261031_v1/gpu_postcheck.csv",
+    "source_sha256": "b3949083dc8fbc7baa56b7bc75e54bbbe93494fea23aaab796250d1122236148",
+    "release_sha256": "b3949083dc8fbc7baa56b7bc75e54bbbe93494fea23aaab796250d1122236148"
+  },
+  {
+    "path": "paper_results/track3/track3_compute_scope_audit.csv",
+    "source": "rebuttal_analysis/track3_compute_scope_audit.csv",
+    "source_sha256": "150aa4d54793b78b653ebb3acfd51fedd79e2e8f929b69ed615bc2b873242006",
+    "release_sha256": "f260415bafd3407ed511cab9fff238bd529da9916831c1882c88841b33ebf1a6"
+  },
+  {
+    "path": "paper_results/track3/track3_calibration_sample_manifest.csv",
+    "source": "rebuttal_analysis/track3_calibration_sample_manifest.csv",
+    "source_sha256": "8ec7c8b92d5b342c69cf1ce361cc56c88c492efa3cf723bc266618c1509103c5",
+    "release_sha256": "753f7c8e107648675c45ef0a6a5c2c1c7de5902fbb72330b8a7ca9a315373fa3"
+  },
+  {
+    "path": "paper_results/track3/track3_calibration_overlap_audit.json",
+    "source": "rebuttal_analysis/track3_calibration_overlap_audit.json",
+    "source_sha256": "1fd1cbc8962cd89efb8b37893df1b5ee3383c9d42cb2f88244f2e7f4b3f4d799",
+    "release_sha256": "d7b0161c4b2941b6f052c90a215e81eca1a12790c556a15fd210cd6bb439aa5f"
+  },
+  {
+    "path": "paper_results/track3/track3_calibration_tsv_identity.json",
+    "source": "rebuttal_analysis/track3_calibration_tsv_identity.json",
+    "source_sha256": "94e5a72c711e731b7e58a867238fcfe1329cf2522fa93208f3165deb9c76f71b",
+    "release_sha256": "dbeb5b7ab56c83f1417917f9195513a41a7d9e2decf6392bba32b5267c74e3a5"
+  },
+  {
+    "path": "paper_results/track3/track3_result_index.csv",
+    "source": "rebuttal_analysis/track3_result_index.csv",
+    "source_sha256": "a71ded6a3c86380348fc0d3791b7b3d554ab8279ad249a4b7b3834a97f04f723",
+    "release_sha256": "01980481beb3a32e50b96e9bbd95320114b0255f2e7b0046fa5d4a4335a1b8c3"
+  },
+  {
+    "path": "paper_results/track3/track3_paired_bootstrap_results.json",
+    "source": "rebuttal_analysis/track3_paired_bootstrap_results.json",
+    "source_sha256": "a8d41ef496a29462605ce684c35ca90890a68748ac10bfdef138d2374e7852f8",
+    "release_sha256": "e56ebe4d7817be49b18defc1c53107a038aea30156674c21cf7d7ab2e7102934"
+  },
+  {
+    "path": "paper_results/track3/track3_compute_gain_mvbench_full.csv",
+    "source": "MBQ/results/track3_compute_gain_mvbench_full.csv",
+    "source_sha256": "0d35ed002953625b7c23df1a58f48b51c8fd80183d6605da85ef1d134ff6d27d",
+    "release_sha256": "405ebce4b18a35f908895300615a5e4702bcd192e209b31c0763a841c96ff482"
+  },
+  {
+    "path": "paper_results/track3/track3_compute_gain_mvbench_summary.csv",
+    "source": "MBQ/results/track3_compute_gain_mvbench_summary.csv",
+    "source_sha256": "80ce03e368d48c79f3a25af9e29fff252c5e91ab90a4f3701a2376f8b5b55efc",
+    "release_sha256": "dcd498384cc00e197ee59939d0bc5c9d60453319e0df248292d444934eba5514"
+  },
+  {
+    "path": "paper_results/track3/track3_compute_gain_mvbench_modes.csv",
+    "source": "MBQ/results/track3_compute_gain_mvbench_modes.csv",
+    "source_sha256": "bcf2c097dddf5a5a8fd8cedc80bb0c78d7dbad02304c3e9ca0e4dec29c386169",
+    "release_sha256": "71210bceab6db4422f06fa6cfa45bb81c1a9ced8de206e09c8443e5489716340"
+  },
+  {
+    "path": "paper_results/source_tables/fp16.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/fp16.xlsx",
+    "source_sha256": "f00f2dcf152320a525f3e9d51919d8c91859846adf58c0927fe9512bebdb5bd2",
+    "release_sha256": "f00f2dcf152320a525f3e9d51919d8c91859846adf58c0927fe9512bebdb5bd2"
+  },
+  {
+    "path": "paper_results/source_tables/MasQuantW4A8.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/MasQuantW4A8.xlsx",
+    "source_sha256": "80c3e8faac78fc1121130acb5a3bd52c6dc978b74a6b4cc804f54820022ea5eb",
+    "release_sha256": "80c3e8faac78fc1121130acb5a3bd52c6dc978b74a6b4cc804f54820022ea5eb"
+  },
+  {
+    "path": "paper_results/source_tables/MasQuantW8A8.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/MasQuantW8A8.xlsx",
+    "source_sha256": "392bc025c106996c1f8b7848d38ced58ee7df4099fe6a55097748e0ccce94ff5",
+    "release_sha256": "392bc025c106996c1f8b7848d38ced58ee7df4099fe6a55097748e0ccce94ff5"
+  },
+  {
+    "path": "paper_results/source_tables/MBQW4A8.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/MBQW4A8.xlsx",
+    "source_sha256": "ba6bd27b8827d997fc1d21335886609f8d8bdaf68eaa97fdf6fe31effc4dd1b2",
+    "release_sha256": "ba6bd27b8827d997fc1d21335886609f8d8bdaf68eaa97fdf6fe31effc4dd1b2"
+  },
+  {
+    "path": "paper_results/source_tables/MBQW8A8.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/MBQW8A8.xlsx",
+    "source_sha256": "b8028c98d0e3f383a571e88ee7744d4ee8fe0aa0472aa45a58cf80c1ced5a7a5",
+    "release_sha256": "b8028c98d0e3f383a571e88ee7744d4ee8fe0aa0472aa45a58cf80c1ced5a7a5"
+  },
+  {
+    "path": "paper_results/source_tables/MQuant_W4A8.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/MQuant_W4A8.xlsx",
+    "source_sha256": "d6635276df3803d2f85a7fc32e596c0a4ca52006d18da0cf0c2e777551ac5f12",
+    "release_sha256": "d6635276df3803d2f85a7fc32e596c0a4ca52006d18da0cf0c2e777551ac5f12"
+  },
+  {
+    "path": "paper_results/source_tables/MQuantW8A8.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/MQuantW8A8.xlsx",
+    "source_sha256": "b24bcba6fe567221d7e0d47129686050597e1b5bcbd567869ec1d3942a54da85",
+    "release_sha256": "b24bcba6fe567221d7e0d47129686050597e1b5bcbd567869ec1d3942a54da85"
+  },
+  {
+    "path": "paper_results/source_tables/QIGW4A8.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/QIGW4A8.xlsx",
+    "source_sha256": "db65cd4b3143fa9fdd20ef3230f4e7d182af6f95a514949557f1e472d09f0617",
+    "release_sha256": "db65cd4b3143fa9fdd20ef3230f4e7d182af6f95a514949557f1e472d09f0617"
+  },
+  {
+    "path": "paper_results/source_tables/QIGW8A8.xlsx",
+    "source": "MMQuantBench_camera_latex/main-results/QIGW8A8.xlsx",
+    "source_sha256": "c6e15da8e18349f3628e7740d0b9a4454e613d06abeeeae5a209d4a7be11825b",
+    "release_sha256": "c6e15da8e18349f3628e7740d0b9a4454e613d06abeeeae5a209d4a7be11825b"
+  },
+  {
+    "path": "paper_results/track12/track12_summary.csv",
+    "source": "MMQuantBench_camera_latex/artifacts/track12_summary.csv",
+    "source_sha256": "532117eaa3c288215b01a887dc34c64f1bd6d4355d11aecae3f02256b7eadc56",
+    "release_sha256": "532117eaa3c288215b01a887dc34c64f1bd6d4355d11aecae3f02256b7eadc56"
+  },
+  {
+    "path": "paper_results/track12/track12_dataset_retention.csv",
+    "source": "MMQuantBench_camera_latex/artifacts/track12_dataset_retention.csv",
+    "source_sha256": "11e802bde0b60a6729cb4e4a95e2dfaa55cc53996a46072501778a83624cd213",
+    "release_sha256": "11e802bde0b60a6729cb4e4a95e2dfaa55cc53996a46072501778a83624cd213"
+  },
+  {
+    "path": "paper_results/track12/track12_family_model_retention.csv",
+    "source": "MMQuantBench_camera_latex/artifacts/track12_family_model_retention.csv",
+    "source_sha256": "b293e3a1d5596e39f52d12929449dea5478c002660b6c37c4e59088b461cf48e",
+    "release_sha256": "b293e3a1d5596e39f52d12929449dea5478c002660b6c37c4e59088b461cf48e"
+  },
+  {
+    "path": "paper_results/track12/track12_missing.csv",
+    "source": "MMQuantBench_camera_latex/artifacts/track12_missing.csv",
+    "source_sha256": "27b36871c9a5cd268eb323773997a58f7b9f5b95a1c1d2a2a9bfcc5936c47861",
+    "release_sha256": "27b36871c9a5cd268eb323773997a58f7b9f5b95a1c1d2a2a9bfcc5936c47861"
+  },
+  {
+    "path": "paper_results/track12/track12_rank_diagnostics.csv",
+    "source": "MMQuantBench_camera_latex/artifacts/track12_rank_diagnostics.csv",
+    "source_sha256": "8d19cd0650771897c8ff009359924d06e2e7a6494fc8f57334581facbcec1e68",
+    "release_sha256": "8d19cd0650771897c8ff009359924d06e2e7a6494fc8f57334581facbcec1e68"
+  },
+  {
+    "path": "paper_results/track12/track12_worst_dataset.csv",
+    "source": "MMQuantBench_camera_latex/artifacts/track12_worst_dataset.csv",
+    "source_sha256": "61573de68c95a32a3d62fdff276f79d1f6020df7366a172c475a410f3502ac8a",
+    "release_sha256": "61573de68c95a32a3d62fdff276f79d1f6020df7366a172c475a410f3502ac8a"
+  },
+  {
+    "path": "paper_results/track12/track12_degradation_full.csv",
+    "source": "MMQuantBench_camera_latex/artifacts/track12_degradation_full.csv",
+    "source_sha256": "c74cda0fc38ba106945f4dc14f68f0d4d30b30a4cc55f27fb823d13db0b7e03f",
+    "release_sha256": "c74cda0fc38ba106945f4dc14f68f0d4d30b30a4cc55f27fb823d13db0b7e03f"
+  },
+  {
+    "path": "paper_results/source_tables/track3/GPTQ.xlsx",
+    "source": "mmquantbench_latex/track3-results/GPTQ.xlsx",
+    "source_sha256": "03358a6f4ee42bf98ac479a11107f6120a6f1bc7351000fb45e32fbdda7bd6b7",
+    "release_sha256": "03358a6f4ee42bf98ac479a11107f6120a6f1bc7351000fb45e32fbdda7bd6b7"
+  },
+  {
+    "path": "paper_results/source_tables/track3/MQuant.xlsx",
+    "source": "mmquantbench_latex/track3-results/MQuant.xlsx",
+    "source_sha256": "e91f5dbd2cfcc822fb2cfd8f1b3fc8b07604f3025126d25197f09ecce0f2b3f1",
+    "release_sha256": "e91f5dbd2cfcc822fb2cfd8f1b3fc8b07604f3025126d25197f09ecce0f2b3f1"
+  },
+  {
+    "path": "paper_results/source_tables/track3/NoisyQuant.xlsx",
+    "source": "mmquantbench_latex/track3-results/NoisyQuant.xlsx",
+    "source_sha256": "a3cab80f7dfcdaa28cb398ae4cb97b13c40a44c2541d7c3299ed1bf7608e128a",
+    "release_sha256": "a3cab80f7dfcdaa28cb398ae4cb97b13c40a44c2541d7c3299ed1bf7608e128a"
+  },
+  {
+    "path": "paper_results/source_tables/track3/SmoothQuant.xlsx",
+    "source": "mmquantbench_latex/track3-results/SmoothQuant.xlsx",
+    "source_sha256": "55bd463d94e1fabf16a61aef6b20dd96c459e976c4fdeaa32607059b31d28191",
+    "release_sha256": "55bd463d94e1fabf16a61aef6b20dd96c459e976c4fdeaa32607059b31d28191"
+  },
+  {
+    "path": "scripts/score_activitynetqa.py",
+    "source": "scripts/rescore_activitynetqa.py",
+    "source_sha256": "9a2ad3c588e55af01e7732be95a12d1df541d4b4ac334e28a8bfc0a3fab71324",
+    "release_sha256": "c2be069d696317c82caa9ce7413b10ffdc2721f2e2c21c576dcc0d43c97a5a3b"
+  },
+  {
+    "path": "methods/MASQuant/lm_eval/LICENSE.md",
+    "source": "https://api.github.com/repos/EleutherAI/lm-evaluation-harness/git/blobs/12e6063183935e876e232db276568baf4954b492",
+    "source_sha256": "a806e42547620dffbc2ec0333322c8b3523b4af11e059be14ef81aa5b1ae021f",
+    "release_sha256": "a806e42547620dffbc2ec0333322c8b3523b4af11e059be14ef81aa5b1ae021f"
+  },
+  {
+    "path": "licenses/LAVIS.txt",
+    "source": "https://api.github.com/repos/salesforce/LAVIS/git/blobs/9ba97919e5b9568c8b9c42ea85251f01049a220e",
+    "source_sha256": "5aca00bff81e12a65992c7f2ecfece6ba7a923193c7a1d33a1b60f657e8cf11a",
+    "release_sha256": "5aca00bff81e12a65992c7f2ecfece6ba7a923193c7a1d33a1b60f657e8cf11a"
+  },
+  {
+    "path": "licenses/Qwen-VL.txt",
+    "source": "https://api.github.com/repos/QwenLM/Qwen-VL/git/blobs/2995381cdff5a60abebebf13dce920ca5192294a",
+    "source_sha256": "a25ee06d1fa41e99efac462bdd3f525862cb567bd8e7bcabbfd90132077f22d2",
+    "release_sha256": "a25ee06d1fa41e99efac462bdd3f525862cb567bd8e7bcabbfd90132077f22d2"
+  },
+  {
+    "path": "licenses/GLM-4.txt",
+    "source": "https://api.github.com/repos/THUDM/GLM-4/git/blobs/4191e11df2f60fa8bacabae374d5d04bbe94e182",
+    "source_sha256": "dbf20940fee31522037138a3e65b45dc5a74e60b226410db97b696bd2b0bad20",
+    "release_sha256": "dbf20940fee31522037138a3e65b45dc5a74e60b226410db97b696bd2b0bad20"
+  },
+  {
+    "path": "licenses/labml.txt",
+    "source": "https://api.github.com/repos/labmlai/annotated_deep_learning_paper_implementations/git/blobs/704c339ab127964895ed87fbaf200ca4bad9fe93",
+    "source_sha256": "22c7cae23a2b00cbcef45e6ffa64e9341f549ca48c24b31522e7962fecf71c51",
+    "release_sha256": "22c7cae23a2b00cbcef45e6ffa64e9341f549ca48c24b31522e7962fecf71c51"
+  },
+  {
+    "path": "licenses/CC-BY-NC-4.0.txt",
+    "source": "https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt",
+    "source_sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+    "release_sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "results": {
+    "mme": {
+      "alias": "mme",
+      "mme_cognition_score,none": 521.0714285714286,
+      "mme_cognition_score_stderr,none": "N/A",
+      "mme_cognition_score_stderr_clt,none": 0.025707640425900465,
+      "mme_cognition_score_stderr_clustered,none": "N/A",
+      "mme_perception_score,none": 1619.5241096438576,
+      "mme_perception_score_stderr,none": "N/A",
+      "mme_perception_score_stderr_clt,none": 0.007866497719296867,
+      "mme_perception_score_stderr_clustered,none": "N/A"
+    }
+  }
+}

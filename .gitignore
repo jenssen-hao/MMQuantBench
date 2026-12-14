@@ -1,0 +1,54 @@
+# Generated benchmark artifacts
+/outputs/
+/results/
+results_*/
+result_*/
+/logs/
+wandb/
+*.log
+
+# Models, quantization parameters, and caches
+/models/
+/checkpoints/
+scale_cache/
+act_scales/
+data_cache/
+.cache/
+*.bin
+*.ckpt
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Local datasets and machine-specific configuration
+/data/
+/datasets/
+.env
+*.local.*
+
+# Python and editor state
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.vscode/
+.idea/
+.agents/
+.codex/
+.DS_Store
+
+# Runtime artifacts; source adapters and reference measurements are tracked.
+/artifacts/
+methods/*/outputs/
+methods/*/checkpoints/
+methods/*/results*/
+methods/*/logs/
+deployment/e2e/checkpoints/
+deployment/e2e/calibration/
+deployment/e2e/results/
+methods/vision_joint/artifacts/
+model-eval/outputs/

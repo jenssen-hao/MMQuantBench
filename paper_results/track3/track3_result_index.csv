@@ -1,0 +1,91 @@
+configuration,dataset,paper_raw_score,matched_raw_score,result_json,samples_jsonl,source_workbook
+BF16 | BF16,TextVQA,0.8156,0.8156000000000048,paper_results/track3/row_results/b86402af82d0.json,paper_results/track3/samples/textvqa_bf16.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | BF16,ChartQA,0.8464,0.8464,paper_results/track3/row_results/b86402af82d0.json,paper_results/track3/samples/chartqa_bf16.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | BF16,MMBench-EN-Dev,84.622,84.62199312714776,paper_results/track3/row_results/b86402af82d0.json,paper_results/track3/samples/mmbench_bf16.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | BF16,GQA,0.6168,0.6167912227699157,paper_results/track3/row_results/b86402af82d0.json,paper_results/track3/samples/gqa_bf16.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | BF16,MME Total,2374.6516,2374.6515606242497,paper_results/track3/row_results/b86402af82d0.json,paper_results/track3/samples/mme_bf16.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | BF16,VideoMME,64.0741,64.07407407407408,paper_results/track3/row_results/0129d0b7f0ed.json,paper_results/track3/samples/videomme_bf16.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W8A8,TextVQA,0.7994,,,,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W8A8,ChartQA,0.8344,,,,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W8A8,MMBench-EN-Dev,81.5292,,,,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W8A8,GQA,0.6049,,,,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W8A8,MME Total,2261.3782,,,,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W8A8,VideoMME,62.037,,,,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W4A8,TextVQA,0.7938,0.7938400000000047,paper_results/track3/row_results/f0b024bd9b84.json,paper_results/track3/samples/textvqa_llm_only.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W4A8,ChartQA,0.8116,0.8116,paper_results/track3/row_results/44f3f2e6ce38.json,paper_results/track3/samples/chartqa_llm_only.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W4A8,MMBench-EN-Dev,79.811,79.8109965635739,paper_results/track3/row_results/73e2c269fe18.json,paper_results/track3/samples/mmbench_llm_only.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W4A8,GQA,0.6004,0.6004134202575926,paper_results/track3/row_results/7af999ebd03a.json,paper_results/track3/samples/gqa_llm_only.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W4A8,MME Total,2185.023,2185.0230092036813,paper_results/track3/row_results/44f3f2e6ce38.json,paper_results/track3/samples/mme_llm_only.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+BF16 | MQuant W4A8,VideoMME,62.037,62.03703703703704,paper_results/track3/row_results/9b2f9de0bf27.json,paper_results/track3/samples/videomme_llm_only.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W8A8 | BF16,TextVQA,0.8184,0.8183600000000049,paper_results/track3/row_results/d13701437f21.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W8A8 | BF16,ChartQA,0.8444,0.8444,paper_results/track3/row_results/4cbc2a5802f4.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W8A8 | BF16,MMBench-EN-Dev,84.0206,84.02061855670104,paper_results/track3/row_results/e2929f2de066.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W8A8 | BF16,GQA,0.6137,0.6136905708379711,paper_results/track3/row_results/f7121bf04178.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W8A8 | BF16,MME Total,2367.8051,2367.8051220488196,paper_results/track3/row_results/d2c61533b208.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W8A8 | BF16,VideoMME,64.6667,64.66666666666667,paper_results/track3/row_results/5690601b9905.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | BF16,TextVQA,0.8157,0.8157200000000046,paper_results/track3/row_results/cd58ca9a9033.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | BF16,ChartQA,0.8424,0.8424,paper_results/track3/row_results/df51737dc7bc.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | BF16,MMBench-EN-Dev,83.5911,83.59106529209622,paper_results/track3/row_results/06ca304c5652.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | BF16,GQA,0.6142,0.6142470981078073,paper_results/track3/row_results/5f9dfae05ddd.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | BF16,MME Total,2344.2257,2344.2256902761105,paper_results/track3/row_results/e588f351aac5.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | BF16,VideoMME,64.3333,64.33333333333333,paper_results/track3/row_results/c8adbe7e2a2b.json,,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | MQuant W4A8,TextVQA,0.7993,0.7993000000000047,paper_results/track3/row_results/064ac7989aef.json,paper_results/track3/samples/textvqa_joint.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | MQuant W4A8,ChartQA,0.814,0.814,paper_results/track3/row_results/f7940ce93814.json,paper_results/track3/samples/chartqa_joint.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | MQuant W4A8,MMBench-EN-Dev,79.7251,79.72508591065292,paper_results/track3/row_results/4dfee35dbf41.json,paper_results/track3/samples/mmbench_joint.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | MQuant W4A8,GQA,0.5945,0.5945301319764669,paper_results/track3/row_results/29f8a7274b15.json,paper_results/track3/samples/gqa_joint.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | MQuant W4A8,MME Total,2222.9486,2222.9485794317725,paper_results/track3/row_results/cb3409f91cbe.json,paper_results/track3/samples/mme_joint.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+GPTQ W4A8 | MQuant W4A8,VideoMME,60.8889,60.888888888888886,paper_results/track3/row_results/ff58efea1b96.json,paper_results/track3/samples/videomme_joint.jsonl,paper_results/source_tables/track3/GPTQ.xlsx
+MQuant-ViT W8A8 | BF16,TextVQA,0.7413,0.741300000000004,paper_results/track3/row_results/082a21ffd15a.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W8A8 | BF16,ChartQA,0.778,0.778,paper_results/track3/row_results/082a21ffd15a.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W8A8 | BF16,MMBench-EN-Dev,79.2096,79.20962199312714,paper_results/track3/row_results/082a21ffd15a.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W8A8 | BF16,GQA,0.5951,0.5950866592463031,paper_results/track3/row_results/082a21ffd15a.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W8A8 | BF16,MME Total,2271.5368,2271.5368147258905,paper_results/track3/row_results/082a21ffd15a.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W8A8 | BF16,VideoMME,60.0741,60.074074074074076,paper_results/track3/row_results/c661e18f9d34.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | BF16,TextVQA,0.7386,0.7386000000000041,paper_results/track3/row_results/e6a29fa426bc.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | BF16,ChartQA,0.7648,0.7648,paper_results/track3/row_results/e6a29fa426bc.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | BF16,MMBench-EN-Dev,78.866,78.8659793814433,paper_results/track3/row_results/e6a29fa426bc.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | BF16,GQA,0.5943,0.5942916202893942,paper_results/track3/row_results/e6a29fa426bc.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | BF16,MME Total,2283.0335,2283.033513405362,paper_results/track3/row_results/e6a29fa426bc.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | BF16,VideoMME,60.2593,60.25925925925926,paper_results/track3/row_results/13301ea78b9c.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | MQuant W4A8,TextVQA,0.7267,0.726720000000004,paper_results/track3/row_results/11d6633673a9.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | MQuant W4A8,ChartQA,0.682,0.682,paper_results/track3/row_results/11d6633673a9.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | MQuant W4A8,MMBench-EN-Dev,74.5704,74.5704467353952,paper_results/track3/row_results/11d6633673a9.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | MQuant W4A8,GQA,0.5693,0.569327397042455,paper_results/track3/row_results/11d6633673a9.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | MQuant W4A8,MME Total,2096.7871,2096.7871148459385,paper_results/track3/row_results/11d6633673a9.json,,paper_results/source_tables/track3/MQuant.xlsx
+MQuant-ViT W4A8 | MQuant W4A8,VideoMME,56.8519,56.851851851851855,paper_results/track3/row_results/06c77bfd92a7.json,,paper_results/source_tables/track3/MQuant.xlsx
+NoisyQuant W8A8 | BF16,TextVQA,0.8119,0.8119200000000045,paper_results/track3/row_results/3a1e3107255a.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W8A8 | BF16,ChartQA,0.8408,0.8408,paper_results/track3/row_results/f7b00c7dd2d0.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W8A8 | BF16,MMBench-EN-Dev,84.3643,84.36426116838489,paper_results/track3/row_results/d1eb8e1df996.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W8A8 | BF16,GQA,0.6138,0.613770074733662,paper_results/track3/row_results/f31a9b741037.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W8A8 | BF16,MME Total,2366.2773,2366.27731092437,paper_results/track3/row_results/23ed2f624031.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W8A8 | BF16,VideoMME,64.0,64.0,paper_results/track3/row_results/4e92000db34f.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | BF16,TextVQA,0.7549,0.7549400000000047,paper_results/track3/row_results/ff67ca04c5dd.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | BF16,ChartQA,0.7636,0.7636,paper_results/track3/row_results/c2460066cbc2.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | BF16,MMBench-EN-Dev,78.3505,78.35051546391753,paper_results/track3/row_results/15cf60dc2e68.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | BF16,GQA,0.5991,0.5991413579265384,paper_results/track3/row_results/d87e82da5005.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | BF16,MME Total,2140.5955,2140.595538215286,paper_results/track3/row_results/1dcc2370c86f.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | BF16,VideoMME,59.1852,59.18518518518518,paper_results/track3/row_results/3a5a8bf6a8bd.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | MQuant W4A8,TextVQA,0.7243,0.7243400000000042,paper_results/track3/row_results/f2a8ae2eb57d.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | MQuant W4A8,ChartQA,0.6364,0.6364,paper_results/track3/row_results/01235aeca036.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | MQuant W4A8,MMBench-EN-Dev,71.8213,71.8213058419244,paper_results/track3/row_results/922723177bed.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | MQuant W4A8,GQA,0.575,0.5749721736365082,paper_results/track3/row_results/7ac0d1bfaf74.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | MQuant W4A8,MME Total,1923.9621,1923.9620848339337,paper_results/track3/row_results/21d44312076a.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+NoisyQuant W4A8 | MQuant W4A8,VideoMME,54.3704,54.370370370370374,paper_results/track3/row_results/4518d2f7f297.json,,paper_results/source_tables/track3/NoisyQuant.xlsx
+SmoothQuant W8A8 | BF16,TextVQA,0.8179,0.817920000000005,paper_results/track3/row_results/de15731fe5e9.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W8A8 | BF16,ChartQA,0.8504,0.8504,paper_results/track3/row_results/3cd1a6f11d47.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W8A8 | BF16,MMBench-EN-Dev,84.5361,84.5360824742268,paper_results/track3/row_results/f906cc0aefb3.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W8A8 | BF16,GQA,0.6136,0.6136110669422802,paper_results/track3/row_results/5a5d5e020a1e.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W8A8 | BF16,MME Total,2363.0608,2363.060824329732,paper_results/track3/row_results/17c1376e41b3.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W8A8 | BF16,VideoMME,64.4074,64.4074074074074,paper_results/track3/row_results/587487159609.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | BF16,TextVQA,0.7418,0.7418400000000039,paper_results/track3/row_results/35a951eb160f.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | BF16,ChartQA,0.7368,0.7368,paper_results/track3/row_results/8b8c9413eb09.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | BF16,MMBench-EN-Dev,78.6082,78.6082474226804,paper_results/track3/row_results/8ec5770619e6.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | BF16,GQA,0.5964,0.5964382254730481,paper_results/track3/row_results/19037a390fea.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | BF16,MME Total,2150.005,2150.0050020008002,paper_results/track3/row_results/72d5bdde4695.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | BF16,VideoMME,58.7407,58.74074074074074,paper_results/track3/row_results/571296a13619.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | MQuant W4A8,TextVQA,0.7041,0.7040800000000037,paper_results/track3/row_results/d66f4bef7076.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | MQuant W4A8,ChartQA,0.5872,0.5872,paper_results/track3/row_results/01da78abc252.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | MQuant W4A8,MMBench-EN-Dev,71.8213,71.8213058419244,paper_results/track3/row_results/c29d2ea37e75.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | MQuant W4A8,GQA,0.5705,0.5705199554778184,paper_results/track3/row_results/3ecd34c79cab.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | MQuant W4A8,MME Total,1920.8731,1920.873149259704,paper_results/track3/row_results/307ff5982c7a.json,,paper_results/source_tables/track3/SmoothQuant.xlsx
+SmoothQuant W4A8 | MQuant W4A8,VideoMME,55.8889,55.888888888888886,paper_results/track3/row_results/02c38eb0477d.json,,paper_results/source_tables/track3/SmoothQuant.xlsx

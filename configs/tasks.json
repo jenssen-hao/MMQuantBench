@@ -1,0 +1,23 @@
+{
+  "image": {
+    "tasks": "gqa,textvqa_val,docvqa_val,chartqa,mme,mmbench_en_dev",
+    "model_args_extra": {
+      "qwen3_vl": "max_pixels=1605632",
+      "internvl3_5": "modality=image"
+    }
+  },
+  "caption": {
+    "tasks": "coco_karpathy_test,nocaps_val",
+    "model_args_extra": {
+      "qwen3_vl": "max_pixels=1605632",
+      "internvl3_5": "modality=image"
+    }
+  },
+  "video": {
+    "tasks": "activitynetqa,mvbench,videomme",
+    "model_args_extra": {
+      "qwen3_vl": "max_pixels=786432,max_num_frames=32",
+      "internvl3_5": "modality=video,num_frame=32"
+    }
+  }
+}

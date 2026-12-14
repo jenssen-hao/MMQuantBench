@@ -1,0 +1,17 @@
+model: qwen3_vl
+model_args: pretrained="Qwen/Qwen3-VL-8B-Instruct",device_map=auto
+
+tasks: mmmu_val
+batch_size: 1
+log_samples: True
+log_samples_suffix: qwen3_vl_qig
+
+method: qig
+run_process: False
+pseudo_quant: True
+w_bit: 3
+a_bit: 16
+w_group: 128
+scale_path: scale_cache/qig/qwen3_vl_8b_w3a16.pt
+
+output_path: output/qwen3_vl_qig

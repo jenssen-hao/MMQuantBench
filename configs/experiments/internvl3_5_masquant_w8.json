@@ -1,0 +1,21 @@
+{
+  "entry": "run_benchmark.py",
+  "args": [
+    "--method",
+    "masquant",
+    "--model",
+    "internvl3_5",
+    "--model-path",
+    "${MODEL_PATH}",
+    "--w-bits",
+    "8",
+    "--a-bits",
+    "8",
+    "--output-dir",
+    "outputs/internvl3_5/masquant/w8a8",
+    "--gpu",
+    "${GPU_IDS}",
+    "--mas-params",
+    "${MAS_PARAMS}"
+  ]
+}

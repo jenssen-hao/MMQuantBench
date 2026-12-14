@@ -1,0 +1,24 @@
+# model
+model: qwen3_vl
+model_args: pretrained="Qwen/Qwen3-VL-8B-Instruct",device_map=auto
+
+# calibration data
+calib_data: coco
+n_samples: 128
+micro_batch_size: 1
+data_path: "your/coco/caption/path"
+image_folder: "your/coco/image/folder"
+few_shot_format: False
+interleave_format: False
+text_data_path: ""
+
+# QIG W3A16
+method: qig
+run_process: True
+w_bit: 3
+a_bit: 16
+w_group: 128
+reweight: True
+distort: False
+loss_mode: mae
+scale_path: scale_cache/qig/qwen3_vl_8b_w3a16.pt

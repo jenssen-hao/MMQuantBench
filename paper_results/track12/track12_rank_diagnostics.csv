@@ -1,0 +1,9 @@
+method,bit_width,Description,Text-centric,Visual reasoning,Video-temporal,rank_range,rank_variance,top1,top2
+MBQ,W8A8,2,1,2,2,1,0.187500,1,4
+MASQuant,W8A8,1,3,3,3,2,0.750000,1,1
+MQuant,W8A8,4,4,4,4,0,0.000000,0,0
+QIG,W8A8,3,2,1,1,2,0.687500,2,3
+MBQ,W4A8,2,2,2,2,0,0.000000,0,4
+MASQuant,W4A8,3,4,4,4,1,0.187500,0,0
+MQuant,W4A8,1,1,1,1,0,0.000000,4,4
+QIG,W4A8,4,3,3,3,1,0.187500,0,0

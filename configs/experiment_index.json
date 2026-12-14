@@ -1,0 +1,218 @@
+[
+  {
+    "configuration": "internvl3_5_masquant_w4",
+    "file": "configs/experiments/internvl3_5_masquant_w4.json",
+    "method": "masquant",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "internvl3_5_masquant_w8",
+    "file": "configs/experiments/internvl3_5_masquant_w8.json",
+    "method": "masquant",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "internvl3_5_mbq_w4",
+    "file": "configs/experiments/internvl3_5_mbq_w4.json",
+    "method": "mbq",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "internvl3_5_mbq_w8",
+    "file": "configs/experiments/internvl3_5_mbq_w8.json",
+    "method": "mbq",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "internvl3_5_model-eval_w16",
+    "file": "configs/experiments/internvl3_5_model-eval_w16.json",
+    "method": "model-eval",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "internvl3_5_mquant_w4",
+    "file": "configs/experiments/internvl3_5_mquant_w4.json",
+    "method": "mquant",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "internvl3_5_mquant_w8",
+    "file": "configs/experiments/internvl3_5_mquant_w8.json",
+    "method": "mquant",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "internvl3_5_qig_w4",
+    "file": "configs/experiments/internvl3_5_qig_w4.json",
+    "method": "qig",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "internvl3_5_qig_w8",
+    "file": "configs/experiments/internvl3_5_qig_w8.json",
+    "method": "qig",
+    "model_backend": "internvl3_5"
+  },
+  {
+    "configuration": "qwen3_vl_masquant_w4",
+    "file": "configs/experiments/qwen3_vl_masquant_w4.json",
+    "method": "masquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "qwen3_vl_masquant_w8",
+    "file": "configs/experiments/qwen3_vl_masquant_w8.json",
+    "method": "masquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "qwen3_vl_mbq_w4",
+    "file": "configs/experiments/qwen3_vl_mbq_w4.json",
+    "method": "mbq",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "qwen3_vl_mbq_w8",
+    "file": "configs/experiments/qwen3_vl_mbq_w8.json",
+    "method": "mbq",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "qwen3_vl_model-eval_w16",
+    "file": "configs/experiments/qwen3_vl_model-eval_w16.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "qwen3_vl_mquant_w4",
+    "file": "configs/experiments/qwen3_vl_mquant_w4.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "qwen3_vl_mquant_w8",
+    "file": "configs/experiments/qwen3_vl_mquant_w8.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "qwen3_vl_qig_w4",
+    "file": "configs/experiments/qwen3_vl_qig_w4.json",
+    "method": "qig",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "qwen3_vl_qig_w8",
+    "file": "configs/experiments/qwen3_vl_qig_w8.json",
+    "method": "qig",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_gptq_mbq_w4",
+    "file": "configs/experiments/track3_gptq_mbq_w4.json",
+    "method": "mbq",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_gptq_model-eval_w4",
+    "file": "configs/experiments/track3_gptq_model-eval_w4.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_gptq_model-eval_w8",
+    "file": "configs/experiments/track3_gptq_model-eval_w8.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_gptq_mquant_w4",
+    "file": "configs/experiments/track3_gptq_mquant_w4.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_gptq_mquant_w8",
+    "file": "configs/experiments/track3_gptq_mquant_w8.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_gptq_qig_w4",
+    "file": "configs/experiments/track3_gptq_qig_w4.json",
+    "method": "qig",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_mquant_model-eval_w4",
+    "file": "configs/experiments/track3_mquant_model-eval_w4.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_mquant_model-eval_w8",
+    "file": "configs/experiments/track3_mquant_model-eval_w8.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_mquant_mquant_w4",
+    "file": "configs/experiments/track3_mquant_mquant_w4.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_mquant_mquant_w8",
+    "file": "configs/experiments/track3_mquant_mquant_w8.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_noisyquant_model-eval_w4",
+    "file": "configs/experiments/track3_noisyquant_model-eval_w4.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_noisyquant_model-eval_w8",
+    "file": "configs/experiments/track3_noisyquant_model-eval_w8.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_noisyquant_mquant_w4",
+    "file": "configs/experiments/track3_noisyquant_mquant_w4.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_noisyquant_mquant_w8",
+    "file": "configs/experiments/track3_noisyquant_mquant_w8.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_smoothquant_model-eval_w4",
+    "file": "configs/experiments/track3_smoothquant_model-eval_w4.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_smoothquant_model-eval_w8",
+    "file": "configs/experiments/track3_smoothquant_model-eval_w8.json",
+    "method": "model-eval",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_smoothquant_mquant_w4",
+    "file": "configs/experiments/track3_smoothquant_mquant_w4.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  },
+  {
+    "configuration": "track3_smoothquant_mquant_w8",
+    "file": "configs/experiments/track3_smoothquant_mquant_w8.json",
+    "method": "mquant",
+    "model_backend": "qwen3_vl"
+  }
+]

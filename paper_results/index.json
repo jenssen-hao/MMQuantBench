@@ -1,0 +1,36 @@
+{
+  "accuracy_rows": "paper_results/result_index.csv",
+  "track1_track2_track4": {
+    "raw": "paper_results/track12/raw_scores.csv",
+    "workbooks": "paper_results/source_tables",
+    "aggregate_command": "python scripts/aggregate_track12.py",
+    "configs": "configs/experiments",
+    "scales": "paper_results/track12/track4_scale_comparisons.csv"
+  },
+  "track3": {
+    "rows": "paper_results/track3/track3_result_index.csv",
+    "aggregate_command": "python scripts/aggregate_track3.py",
+    "paired_bootstrap_command": "python scripts/paired_bootstrap.py",
+    "paired_samples": "configs/bootstrap_samples.json",
+    "calibration_ids": "paper_results/track3/track3_calibration_sample_manifest.csv",
+    "compute_workload": "configs/compute_workload.json",
+    "compute_counts": "paper_results/track3/track3_compute_gain_mvbench_full.csv"
+  },
+  "track5_operator": {
+    "raw_runs": [
+      "deployment/operator/data/run_1.csv",
+      "deployment/operator/data/run_2.csv",
+      "deployment/operator/data/run_3.csv"
+    ],
+    "median": "deployment/operator/data/track5_median.csv",
+    "protocol": "deployment/operator/README.md"
+  },
+  "track5_e2e": {
+    "summary": "paper_results/track5_e2e/summary.csv",
+    "formal_runs": "paper_results/track5_e2e/formal/runs.jsonl",
+    "paired_runs": "paper_results/track5_e2e/paired/runs.jsonl",
+    "verification": "paper_results/track5_e2e/verification.json",
+    "selection": "configs/e2e_samples.jsonl",
+    "command": "python scripts/run_e2e.py"
+  }
+}

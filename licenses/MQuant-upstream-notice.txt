@@ -1,0 +1,5 @@
+MQuant upstream license declaration
+Source: https://github.com/StiphyJay/MQuant
+Base revision: 7b3e8196e6930b5ce16ec3f058e46687b5d59a6d
+README, License section:
+"MQuant is release under MIT license (see [LICENSE](LICENSE))."

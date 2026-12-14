@@ -1,0 +1,19 @@
+{
+  "results": {
+    "chartqa": {
+      "alias": "chartqa",
+      "relaxed_overall,none": 0.8444,
+      "relaxed_overall_stderr,none": 0.0072509645285737815,
+      "relaxed_overall_stderr_clt,none": 0.007250964528573965,
+      "relaxed_overall_stderr_clustered,none": "N/A",
+      "relaxed_human_split,none": 0.7464,
+      "relaxed_human_split_stderr,none": 0.012310600013734404,
+      "relaxed_human_split_stderr_clt,none": 0.012310600013734446,
+      "relaxed_human_split_stderr_clustered,none": "N/A",
+      "relaxed_augmented_split,none": 0.9424,
+      "relaxed_augmented_split_stderr,none": 0.0065924623964312085,
+      "relaxed_augmented_split_stderr_clt,none": 0.006592462396431144,
+      "relaxed_augmented_split_stderr_clustered,none": "N/A"
+    }
+  }
+}

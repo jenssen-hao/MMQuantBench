@@ -1,0 +1,15 @@
+{
+  "results": {
+    "mmbench_en_dev": {
+      "alias": "mmbench_en_dev",
+      "gpt_eval_score,none": 78.6082474226804,
+      "gpt_eval_score_stderr,none": "N/A",
+      "gpt_eval_score_stderr_clt,none": "N/A",
+      "gpt_eval_score_stderr_clustered,none": "N/A",
+      "submission,none": null,
+      "submission_stderr,none": "N/A",
+      "submission_stderr_clt,none": "N/A",
+      "submission_stderr_clustered,none": "N/A"
+    }
+  }
+}

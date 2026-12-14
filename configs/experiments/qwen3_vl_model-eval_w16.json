@@ -1,0 +1,19 @@
+{
+  "entry": "run_benchmark.py",
+  "args": [
+    "--method",
+    "model-eval",
+    "--model",
+    "qwen3_vl",
+    "--model-path",
+    "${MODEL_PATH}",
+    "--w-bits",
+    "16",
+    "--a-bits",
+    "16",
+    "--output-dir",
+    "outputs/qwen3_vl/model-eval/w16a16",
+    "--gpu",
+    "${GPU_IDS}"
+  ]
+}

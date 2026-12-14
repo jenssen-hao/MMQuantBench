@@ -1,0 +1,7 @@
+{
+  "source": "TextVQA_VAL.tsv",
+  "bytes": 1222773494,
+  "md5": "b233b31f551bbf4056f2f955da3a92cd",
+  "expected_md5_in_vlmeval_dataset": "b233b31f551bbf4056f2f955da3a92cd",
+  "matches_expected_md5": true
+}

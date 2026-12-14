@@ -1,0 +1,33 @@
+{
+  "entry": "run_benchmark.py",
+  "args": [
+    "--method",
+    "mbq",
+    "--model",
+    "qwen3_vl",
+    "--model-path",
+    "${MODEL_PATH}",
+    "--scale-path",
+    "${SCALE_PATH}",
+    "--w-bits",
+    "4",
+    "--a-bits",
+    "8",
+    "--vit-method",
+    "gptq",
+    "--visual-w-bits",
+    "4",
+    "--visual-a-bits",
+    "8",
+    "--vit-calibration-tsv",
+    "${LMUData}/TextVQA_VAL.tsv",
+    "--vit-checkpoint",
+    "artifacts/gptq_vit_w4a8.pt",
+    "--gpu",
+    "${GPU_IDS}",
+    "--tasks",
+    "textvqa_val,chartqa,mmbench_en_dev,gqa,mme,videomme",
+    "--output-dir",
+    "outputs/track3/gptq_mbq_w4"
+  ]
+}

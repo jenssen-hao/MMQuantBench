@@ -1,0 +1,14 @@
+variant,sample_id,graph_static_caption,eager_dynamic_caption
+mquant,000000076674,"A weathered wooden bench sits invitingly on a paved path, facing a serene","A weathered wooden bench sits alone on a paved path beside tall grasses,"
+masquant_cmc,000000076674,"A weathered wooden bench sits alone on a paved path overlooking a calm sea,",A weathered wooden bench sits on a paved path overlooking a calm body of water
+mbq,000000330573,"This is an Accenture advertisement showcasing their high-performance customer service capabilities, using a","This is an Accenture advertisement showcasing their high-performance customer service solutions, using a"
+qig,000000417284,"A modern outdoor pool area with clear shallow water, colorful umbrellas, and lounge","A modern outdoor pool area with clear shallow water, colorful umbrellas, and shaded"
+mbq,000000417284,"A modern outdoor pool area with clear shallow water, colorful umbrellas, and shaded","A modern outdoor pool area with clear shallow water, shaded cabanas, and colorful"
+masquant_split,000000417284,"A modern outdoor pool area with wooden pergolas and colorful umbrellas, surrounded by","A modern outdoor pool area with clear water, colorful umbrellas, and shaded pav"
+mbq,000000555627,A zebra with striking black and white stripes is grazing on green grass in a,A zebra with striking black and white stripes is grazing on lush green grass in
+mquant,000000555627,A zebra with a striped coat is grazing on a grassy field under bright,A zebra with striking black and white stripes is grazing on a grassy field
+masquant_split,000000555627,A zebra grazes peacefully on a lush green field under bright sunlight.,A zebra grazes peacefully on lush green grass in a sunny outdoor setting.
+masquant_cmc,000000555627,"A zebra grazes peacefully on a sunlit grassy field, its distinctive",A zebra grazes peacefully on a grassy field under bright sunlight.
+mbq,000000571146,"A person in a green sweater stands in a living room, playing a game on","A woman in a green sweater stands in a living room, playing a Wii game"
+masquant_split,000000571146,"A woman in a green sweater stands in a living room, playing a Wii game",A person in a green sweater stands in front of a TV playing a Wii game
+masquant_cmc,000000571146,"A person in a green sweater stands facing a TV displaying a Wii Fit game,",A person in a green sweater stands facing a TV screen displaying a Wii Fit game

@@ -1,0 +1,23 @@
+{
+  "entry": "run_benchmark.py",
+  "args": [
+    "--method",
+    "mquant",
+    "--model",
+    "internvl3_5",
+    "--model-path",
+    "${MODEL_PATH}",
+    "--w-bits",
+    "8",
+    "--a-bits",
+    "8",
+    "--output-dir",
+    "outputs/internvl3_5/mquant/w8a8",
+    "--gpu",
+    "${GPU_IDS}",
+    "--calibration-samples",
+    "128",
+    "--calib-num",
+    "256"
+  ]
+}

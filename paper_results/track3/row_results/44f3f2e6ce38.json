@@ -1,0 +1,30 @@
+{
+  "results": {
+    "chartqa": {
+      "alias": "chartqa",
+      "relaxed_overall,none": 0.8116,
+      "relaxed_overall_stderr,none": 0.007822189633361435,
+      "relaxed_overall_stderr_clt,none": 0.007822189633361242,
+      "relaxed_overall_stderr_clustered,none": "N/A",
+      "relaxed_human_split,none": 0.6856,
+      "relaxed_human_split_stderr,none": 0.013136977435502906,
+      "relaxed_human_split_stderr_clt,none": 0.013136977435502916,
+      "relaxed_human_split_stderr_clustered,none": "N/A",
+      "relaxed_augmented_split,none": 0.9376,
+      "relaxed_augmented_split_stderr,none": 0.006844155606996163,
+      "relaxed_augmented_split_stderr_clt,none": 0.00684415560699625,
+      "relaxed_augmented_split_stderr_clustered,none": "N/A"
+    },
+    "mme": {
+      "alias": "mme",
+      "mme_cognition_score,none": 543.9285714285714,
+      "mme_cognition_score_stderr,none": "N/A",
+      "mme_cognition_score_stderr_clt,none": 0.025206193163857814,
+      "mme_cognition_score_stderr_clustered,none": "N/A",
+      "mme_perception_score,none": 1641.0944377751098,
+      "mme_perception_score_stderr,none": "N/A",
+      "mme_perception_score_stderr_clt,none": 0.007580872236319834,
+      "mme_perception_score_stderr_clustered,none": "N/A"
+    }
+  }
+}

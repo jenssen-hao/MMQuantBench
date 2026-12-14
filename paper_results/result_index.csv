@@ -1,0 +1,619 @@
+track,model,configuration,dataset,score,config,source
+1/2,Qwen3-VL-8B,MBQ W8A8,coco_karpathy_test,0.8581,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,nocaps_val,0.8579,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,gqa,0.6181,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,textvqa_val,0.8162,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,docvqa_val,0.954,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,chartqa,0.8516,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,mmbench_en_dev,84.1065,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,mme,2333.1264,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,activitynetqa,62.7,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,mvbench,68.25,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W8A8,videomme,64.5185,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,coco_karpathy_test,0.8583,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,nocaps_val,0.855,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,gqa,0.6218,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,textvqa_val,0.7962,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,docvqa_val,0.9465,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,chartqa,0.834,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,mmbench_en_dev,83.0756,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,mme,2325.892,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,activitynetqa,61.8625,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,mvbench,67.95,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W8A8,videomme,61.7778,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,coco_karpathy_test,0.8596,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,nocaps_val,0.8587,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,gqa,0.6158,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,textvqa_val,0.8288,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,docvqa_val,0.9599,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,chartqa,0.826,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,mmbench_en_dev,87.8007,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,mme,2458.4544,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,activitynetqa,66.5125,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,mvbench,73.2,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W8A8,videomme,69.4815,configs/experiments/qwen3_vl_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,coco_karpathy_test,0.8445,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,nocaps_val,0.8403,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,gqa,0.6113,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,textvqa_val,0.7633,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,docvqa_val,0.9107,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,chartqa,0.868,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,mmbench_en_dev,83.9347,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,mme,2364.2932,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,activitynetqa,60.1125,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,mvbench,72.9,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W8A8,videomme,63.2222,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,coco_karpathy_test,0.844,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,nocaps_val,0.8383,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,gqa,0.5983,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,textvqa_val,0.762,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,docvqa_val,0.9031,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,chartqa,0.8556,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,mmbench_en_dev,82.0447,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,mme,2273.0199,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,activitynetqa,59.675,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,mvbench,71.275,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W8A8,videomme,63.1111,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,coco_karpathy_test,0.8425,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,nocaps_val,0.8366,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,gqa,0.6245,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,textvqa_val,0.7648,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,docvqa_val,0.9156,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,chartqa,0.8748,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,mmbench_en_dev,83.8488,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,mme,2383.0451,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,activitynetqa,60.7375,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,mvbench,73.225,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W8A8,videomme,66.2593,configs/experiments/internvl3_5_mbq_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,coco_karpathy_test,0.847,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,nocaps_val,0.8535,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,gqa,0.5558,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,textvqa_val,0.7759,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,docvqa_val,0.9291,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,chartqa,0.756,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,mmbench_en_dev,78.3505,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,mme,2049.3601,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,activitynetqa,58.2375,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,mvbench,64.675,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MBQ W4A8,videomme,60.2593,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,coco_karpathy_test,0.8459,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,nocaps_val,0.8477,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,gqa,0.5713,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,textvqa_val,0.7959,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,docvqa_val,0.9057,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,chartqa,0.7328,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,mmbench_en_dev,79.2096,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,mme,2117.8833,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,activitynetqa,58.05,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,mvbench,62.9,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MBQ W4A8,videomme,56.7778,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,coco_karpathy_test,0.8566,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,nocaps_val,0.8558,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,gqa,0.5735,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,textvqa_val,0.7817,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,docvqa_val,0.9435,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,chartqa,0.7044,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,mmbench_en_dev,84.7938,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,mme,2380.9717,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,activitynetqa,63.8,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,mvbench,71.575,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MBQ W4A8,videomme,67,configs/experiments/qwen3_vl_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,coco_karpathy_test,0.8353,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,nocaps_val,0.8321,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,gqa,0.5685,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,textvqa_val,0.6926,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,docvqa_val,0.8486,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,chartqa,0.8228,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,mmbench_en_dev,79.0378,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,mme,2191.5357,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,activitynetqa,57.7125,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,mvbench,68.3,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MBQ W4A8,videomme,58.3704,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,coco_karpathy_test,0.8383,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,nocaps_val,0.833,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,gqa,0.5181,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,textvqa_val,0.6635,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,docvqa_val,0.8259,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,chartqa,0.808,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,mmbench_en_dev,75.1718,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,mme,2099.0165,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,activitynetqa,54.0125,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,mvbench,65.65,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MBQ W4A8,videomme,57.8889,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,coco_karpathy_test,0.8395,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,nocaps_val,0.8353,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,gqa,0.5911,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,textvqa_val,0.7108,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,docvqa_val,0.8735,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,chartqa,0.8432,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,mmbench_en_dev,80.3265,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,mme,2297.3366,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,activitynetqa,56.975,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,mvbench,71.75,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MBQ W4A8,videomme,61.5926,configs/experiments/internvl3_5_mbq_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,coco_karpathy_test,0.857,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,nocaps_val,0.8571,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,gqa,0.6021,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,textvqa_val,0.7985,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,docvqa_val,0.9519,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,chartqa,0.8376,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,mmbench_en_dev,81.0997,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,mme,2324.2305,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,activitynetqa,61.1125,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,mvbench,66.325,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W8A8,videomme,62.2592,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,coco_karpathy_test,0.8593,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,nocaps_val,0.8549,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,gqa,0.6197,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,textvqa_val,0.7975,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,docvqa_val,0.9461,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,chartqa,0.8328,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,mmbench_en_dev,82.9897,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,mme,2314.4837,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,activitynetqa,61.6125,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,mvbench,67.625,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W8A8,videomme,61.5926,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,coco_karpathy_test,0.8589,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,nocaps_val,0.8589,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,gqa,0.6123,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,textvqa_val,0.8307,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,docvqa_val,0.9597,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,chartqa,0.7276,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,mmbench_en_dev,86.0825,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,mme,2469.9351,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,activitynetqa,65.8375,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,mvbench,71.7,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W8A8,videomme,67.963,configs/experiments/qwen3_vl_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,coco_karpathy_test,0.8443,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,nocaps_val,0.8399,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,gqa,0.6156,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,textvqa_val,0.7687,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,docvqa_val,0.9082,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,chartqa,0.8716,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,mmbench_en_dev,83.5052,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,mme,2358.4629,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,activitynetqa,59.8875,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,mvbench,72.875,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W8A8,videomme,63.3704,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,coco_karpathy_test,0.8457,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,nocaps_val,0.8384,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,gqa,0.6013,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,textvqa_val,0.7636,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,docvqa_val,0.9043,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,chartqa,0.858,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,mmbench_en_dev,81.7869,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,mme,2262.5027,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,activitynetqa,59.325,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,mvbench,71.65,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W8A8,videomme,62.4074,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,coco_karpathy_test,0.8434,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,nocaps_val,0.8371,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,gqa,0.6292,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,textvqa_val,0.7626,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,docvqa_val,0.9188,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,chartqa,0.8768,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,mmbench_en_dev,83.5911,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,mme,2362.1877,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,activitynetqa,60.4125,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,mvbench,73.025,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W8A8,videomme,65.7778,configs/experiments/internvl3_5_masquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,coco_karpathy_test,0.844,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,nocaps_val,0.8469,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,gqa,0.5484,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,textvqa_val,0.7248,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,docvqa_val,0.9007,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,chartqa,0.7076,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,mmbench_en_dev,55.9279,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,mme,2007.4748,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,activitynetqa,58.3375,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,mvbench,57.1,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MASQuant W4A8,videomme,52.4815,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,coco_karpathy_test,0.8532,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,nocaps_val,0.852,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,gqa,0.5669,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,textvqa_val,0.6871,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,docvqa_val,0.8847,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,chartqa,0.6996,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,mmbench_en_dev,75.2577,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,mme,2138.7315,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,activitynetqa,57.85,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,mvbench,60.3,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MASQuant W4A8,videomme,55.3333,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,coco_karpathy_test,0.8541,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,nocaps_val,0.8513,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,gqa,0.5874,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,textvqa_val,0.7762,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,docvqa_val,0.9493,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,chartqa,0.6812,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,mmbench_en_dev,84.3643,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,mme,2433.3565,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,activitynetqa,59.55,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,mvbench,60.25,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MASQuant W4A8,videomme,59.037,configs/experiments/qwen3_vl_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,coco_karpathy_test,0.8363,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,nocaps_val,0.8343,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,gqa,0.558,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,textvqa_val,0.6908,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,docvqa_val,0.8325,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,chartqa,0.81,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,mmbench_en_dev,73.6254,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,mme,2114.947,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,activitynetqa,57.9875,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,mvbench,66.225,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MASQuant W4A8,videomme,56.8888,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,coco_karpathy_test,0.8378,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,nocaps_val,0.8317,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,gqa,0.5228,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,textvqa_val,0.6241,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,docvqa_val,0.8015,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,chartqa,0.7632,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,mmbench_en_dev,66.2371,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,mme,2004.3396,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,activitynetqa,55.0749,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,mvbench,60.225,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MASQuant W4A8,videomme,53.4444,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,coco_karpathy_test,0.839,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,nocaps_val,0.8346,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,gqa,0.572,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,textvqa_val,0.7007,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,docvqa_val,0.8605,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,chartqa,0.824,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,mmbench_en_dev,76.2027,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,mme,2279.268,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,activitynetqa,56.6875,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,mvbench,66.375,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MASQuant W4A8,videomme,57.1481,configs/experiments/internvl3_5_masquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,coco_karpathy_test,0.8565,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,nocaps_val,0.8561,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,gqa,0.6049,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,textvqa_val,0.7994,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,docvqa_val,0.9502,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,chartqa,0.8344,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,mmbench_en_dev,81.5292,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,mme,2261.3782,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,activitynetqa,61.625,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,mvbench,66.525,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W8A8,videomme,62.037,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,coco_karpathy_test,0.8558,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,nocaps_val,0.8551,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,gqa,0.6026,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,textvqa_val,0.7638,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,docvqa_val,0.9345,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,chartqa,0.8032,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,mmbench_en_dev,78.4364,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,mme,2075.3818,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,activitynetqa,59.95,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,mvbench,67.975,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W8A8,videomme,59.3704,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,coco_karpathy_test,0.8586,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,nocaps_val,0.8576,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,gqa,0.6123,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,textvqa_val,0.8233,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,docvqa_val,0.962,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,chartqa,0.8428,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,mmbench_en_dev,85.9966,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,mme,2426.616,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,activitynetqa,66.15,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,mvbench,72.875,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W8A8,videomme,68.5926,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,coco_karpathy_test,0.8422,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,nocaps_val,0.8377,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,gqa,0.6042,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,textvqa_val,0.7553,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,docvqa_val,0.8951,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,chartqa,0.8516,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,mmbench_en_dev,79.5533,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,mme,2274.2975,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,activitynetqa,58.2928,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,mvbench,70.6,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W8A8,videomme,61.2963,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,coco_karpathy_test,0.8403,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,nocaps_val,0.8349,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,gqa,0.5916,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,textvqa_val,0.748,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,docvqa_val,0.8871,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,chartqa,0.8376,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,mmbench_en_dev,76.9759,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,mme,2168.533,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,activitynetqa,58.6125,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,mvbench,67.25,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W8A8,videomme,58.2222,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,coco_karpathy_test,0.8432,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,nocaps_val,0.8365,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,gqa,0.6251,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,textvqa_val,0.7549,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,docvqa_val,0.909,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,chartqa,0.866,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,mmbench_en_dev,82.3883,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,mme,2367.3286,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,activitynetqa,60.75,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,mvbench,71.825,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W8A8,videomme,65.1481,configs/experiments/internvl3_5_mquant_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,coco_karpathy_test,0.8562,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,nocaps_val,0.855,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,gqa,0.6004,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,textvqa_val,0.7938,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,docvqa_val,0.9459,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,chartqa,0.8116,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,mmbench_en_dev,79.811,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,mme,2185.023,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,activitynetqa,61.8,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,mvbench,64.45,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,MQuant W4A8,videomme,62.037,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,coco_karpathy_test,0.8572,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,nocaps_val,0.8555,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,gqa,0.5915,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,textvqa_val,0.7639,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,docvqa_val,0.9327,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,chartqa,0.7836,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,mmbench_en_dev,76.5464,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,mme,2056.0376,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,activitynetqa,58.2125,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,mvbench,62.85,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,MQuant W4A8,videomme,57.7778,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,coco_karpathy_test,0.8584,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,nocaps_val,0.857,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,gqa,0.6132,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,textvqa_val,0.8225,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,docvqa_val,0.9614,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,chartqa,0.7876,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,mmbench_en_dev,86.2543,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,mme,2447.6348,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,activitynetqa,65.8125,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,mvbench,72.275,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,MQuant W4A8,videomme,68.3333,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,coco_karpathy_test,0.8399,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,nocaps_val,0.8359,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,gqa,0.6004,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,textvqa_val,0.7521,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,docvqa_val,0.8878,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,chartqa,0.8488,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,mmbench_en_dev,79.7251,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,mme,2163.3418,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,activitynetqa,59.25,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,mvbench,69.325,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,MQuant W4A8,videomme,60.1481,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,coco_karpathy_test,0.8405,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,nocaps_val,0.8348,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,gqa,0.5877,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,textvqa_val,0.7477,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,docvqa_val,0.8787,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,chartqa,0.8208,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,mmbench_en_dev,77.3196,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,mme,2037.2529,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,activitynetqa,58.825,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,mvbench,65.025,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,MQuant W4A8,videomme,57.5556,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,coco_karpathy_test,0.8415,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,nocaps_val,0.8359,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,gqa,0.6163,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,textvqa_val,0.7532,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,docvqa_val,0.9048,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,chartqa,0.866,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,mmbench_en_dev,82.1306,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,mme,2359.5913,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,activitynetqa,60.3,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,mvbench,71.675,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,MQuant W4A8,videomme,63.963,configs/experiments/internvl3_5_mquant_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,coco_karpathy_test,0.8568,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,nocaps_val,0.857,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,gqa,0.6186,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,textvqa_val,0.8152,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,docvqa_val,0.9542,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,chartqa,0.8508,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,mmbench_en_dev,85.0515,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,mme,2363.2236,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,activitynetqa,63.0125,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,mvbench,68.925,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W8A8,videomme,64.2963,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,coco_karpathy_test,0.8581,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,nocaps_val,0.8536,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,gqa,0.6204,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,textvqa_val,0.7965,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,docvqa_val,0.9482,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,chartqa,0.836,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,mmbench_en_dev,82.732,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,mme,2346.2347,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,activitynetqa,62.125,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,mvbench,68,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W8A8,videomme,61.2963,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,coco_karpathy_test,0.8594,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,nocaps_val,0.8592,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,gqa,0.6143,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,textvqa_val,0.8297,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,docvqa_val,0.9597,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,chartqa,0.8264,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,mmbench_en_dev,88.0584,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,mme,2461.6831,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,activitynetqa,66.175,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,mvbench,72.825,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W8A8,videomme,69.2593,configs/experiments/qwen3_vl_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,coco_karpathy_test,0.844,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,nocaps_val,0.8403,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,gqa,0.6095,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,textvqa_val,0.7624,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,docvqa_val,0.909,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,chartqa,0.8652,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,mmbench_en_dev,83.4192,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,mme,2351.0953,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,activitynetqa,60.3,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,mvbench,72.925,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W8A8,videomme,63.9259,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,coco_karpathy_test,0.8441,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,nocaps_val,0.8384,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,gqa,0.5979,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,textvqa_val,0.7608,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,docvqa_val,0.9028,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,chartqa,0.8556,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,mmbench_en_dev,81.7869,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,mme,2287.8629,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,activitynetqa,59.8875,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,mvbench,71.95,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W8A8,videomme,62.6296,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,coco_karpathy_test,0.8428,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,nocaps_val,0.8369,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,gqa,0.6224,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,textvqa_val,0.7613,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,docvqa_val,0.9172,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,chartqa,0.8732,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,mmbench_en_dev,83.9347,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,mme,2360.3756,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,activitynetqa,60.475,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,mvbench,72.925,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W8A8,videomme,66.3704,configs/experiments/internvl3_5_qig_w8.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,coco_karpathy_test,0.8426,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,nocaps_val,0.8505,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,gqa,0.5681,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,textvqa_val,0.7653,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,docvqa_val,0.9281,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,chartqa,0.7276,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,mmbench_en_dev,76.89,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,mme,2090.727,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,activitynetqa,57.9125,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,mvbench,63.975,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-8B,QIG W4A8,videomme,58.8889,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,coco_karpathy_test,0.8485,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,nocaps_val,0.847,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,gqa,0.5585,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,textvqa_val,0.7282,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,docvqa_val,0.9042,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,chartqa,0.7268,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,mmbench_en_dev,77.4914,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,mme,2084.1068,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,activitynetqa,57.7375,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,mvbench,61.075,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-4B,QIG W4A8,videomme,56.7037,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,coco_karpathy_test,0.855,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,nocaps_val,0.8562,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,gqa,0.5842,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,textvqa_val,0.7961,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,docvqa_val,0.9575,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,chartqa,0.7392,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,mmbench_en_dev,85.2234,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,mme,2448.1452,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,activitynetqa,63.8875,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,mvbench,71.175,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,Qwen3-VL-32B,QIG W4A8,videomme,66.2593,configs/experiments/qwen3_vl_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,coco_karpathy_test,0.8328,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,nocaps_val,0.8328,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,gqa,0.5653,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,textvqa_val,0.6891,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,docvqa_val,0.8418,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,chartqa,0.8204,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,mmbench_en_dev,76.6323,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,mme,2182.098,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,activitynetqa,57.5625,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,mvbench,67.4,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-8B,QIG W4A8,videomme,58,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,coco_karpathy_test,0.8386,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,nocaps_val,0.8328,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,gqa,0.501,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,textvqa_val,0.659,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,docvqa_val,0.8264,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,chartqa,0.8032,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,mmbench_en_dev,75.0859,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,mme,2023.2997,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,activitynetqa,56.0625,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,mvbench,66.775,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-4B,QIG W4A8,videomme,57,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,coco_karpathy_test,0.8363,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,nocaps_val,0.8327,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,gqa,0.5698,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,textvqa_val,0.7012,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,docvqa_val,0.869,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,chartqa,0.838,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,mmbench_en_dev,78.6082,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,mme,2275.0828,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,activitynetqa,57.1999,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,mvbench,70.075,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+1/2,InternVL3.5-14B,QIG W4A8,videomme,60.037,configs/experiments/internvl3_5_qig_w4.json,paper_results/track12/raw_scores.csv
+3,Qwen3-VL-8B,BF16 | BF16,TextVQA,0.8156,configs/experiments/qwen3_vl_model-eval_w16.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | BF16,ChartQA,0.8464,configs/experiments/qwen3_vl_model-eval_w16.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | BF16,MMBench-EN-Dev,84.622,configs/experiments/qwen3_vl_model-eval_w16.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | BF16,GQA,0.6168,configs/experiments/qwen3_vl_model-eval_w16.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | BF16,MME Total,2374.6516,configs/experiments/qwen3_vl_model-eval_w16.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | BF16,VideoMME,64.0741,configs/experiments/qwen3_vl_model-eval_w16.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W8A8,TextVQA,0.7994,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W8A8,ChartQA,0.8344,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W8A8,MMBench-EN-Dev,81.5292,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W8A8,GQA,0.6049,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W8A8,MME Total,2261.3782,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W8A8,VideoMME,62.037,configs/experiments/qwen3_vl_mquant_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W4A8,TextVQA,0.7938,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W4A8,ChartQA,0.8116,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W4A8,MMBench-EN-Dev,79.811,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W4A8,GQA,0.6004,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W4A8,MME Total,2185.023,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,BF16 | MQuant W4A8,VideoMME,62.037,configs/experiments/qwen3_vl_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W8A8 | BF16,TextVQA,0.8184,configs/experiments/track3_gptq_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W8A8 | BF16,ChartQA,0.8444,configs/experiments/track3_gptq_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W8A8 | BF16,MMBench-EN-Dev,84.0206,configs/experiments/track3_gptq_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W8A8 | BF16,GQA,0.6137,configs/experiments/track3_gptq_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W8A8 | BF16,MME Total,2367.8051,configs/experiments/track3_gptq_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W8A8 | BF16,VideoMME,64.6667,configs/experiments/track3_gptq_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | BF16,TextVQA,0.8157,configs/experiments/track3_gptq_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | BF16,ChartQA,0.8424,configs/experiments/track3_gptq_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | BF16,MMBench-EN-Dev,83.5911,configs/experiments/track3_gptq_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | BF16,GQA,0.6142,configs/experiments/track3_gptq_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | BF16,MME Total,2344.2257,configs/experiments/track3_gptq_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | BF16,VideoMME,64.3333,configs/experiments/track3_gptq_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | MQuant W4A8,TextVQA,0.7993,configs/experiments/track3_gptq_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | MQuant W4A8,ChartQA,0.814,configs/experiments/track3_gptq_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | MQuant W4A8,MMBench-EN-Dev,79.7251,configs/experiments/track3_gptq_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | MQuant W4A8,GQA,0.5945,configs/experiments/track3_gptq_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | MQuant W4A8,MME Total,2222.9486,configs/experiments/track3_gptq_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,GPTQ W4A8 | MQuant W4A8,VideoMME,60.8889,configs/experiments/track3_gptq_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W8A8 | BF16,TextVQA,0.7413,configs/experiments/track3_mquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W8A8 | BF16,ChartQA,0.778,configs/experiments/track3_mquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W8A8 | BF16,MMBench-EN-Dev,79.2096,configs/experiments/track3_mquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W8A8 | BF16,GQA,0.5951,configs/experiments/track3_mquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W8A8 | BF16,MME Total,2271.5368,configs/experiments/track3_mquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W8A8 | BF16,VideoMME,60.0741,configs/experiments/track3_mquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | BF16,TextVQA,0.7386,configs/experiments/track3_mquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | BF16,ChartQA,0.7648,configs/experiments/track3_mquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | BF16,MMBench-EN-Dev,78.866,configs/experiments/track3_mquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | BF16,GQA,0.5943,configs/experiments/track3_mquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | BF16,MME Total,2283.0335,configs/experiments/track3_mquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | BF16,VideoMME,60.2593,configs/experiments/track3_mquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | MQuant W4A8,TextVQA,0.7267,configs/experiments/track3_mquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | MQuant W4A8,ChartQA,0.682,configs/experiments/track3_mquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | MQuant W4A8,MMBench-EN-Dev,74.5704,configs/experiments/track3_mquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | MQuant W4A8,GQA,0.5693,configs/experiments/track3_mquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | MQuant W4A8,MME Total,2096.7871,configs/experiments/track3_mquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,MQuant-ViT W4A8 | MQuant W4A8,VideoMME,56.8519,configs/experiments/track3_mquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W8A8 | BF16,TextVQA,0.8119,configs/experiments/track3_noisyquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W8A8 | BF16,ChartQA,0.8408,configs/experiments/track3_noisyquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W8A8 | BF16,MMBench-EN-Dev,84.3643,configs/experiments/track3_noisyquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W8A8 | BF16,GQA,0.6138,configs/experiments/track3_noisyquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W8A8 | BF16,MME Total,2366.2773,configs/experiments/track3_noisyquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W8A8 | BF16,VideoMME,64.0,configs/experiments/track3_noisyquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | BF16,TextVQA,0.7549,configs/experiments/track3_noisyquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | BF16,ChartQA,0.7636,configs/experiments/track3_noisyquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | BF16,MMBench-EN-Dev,78.3505,configs/experiments/track3_noisyquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | BF16,GQA,0.5991,configs/experiments/track3_noisyquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | BF16,MME Total,2140.5955,configs/experiments/track3_noisyquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | BF16,VideoMME,59.1852,configs/experiments/track3_noisyquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | MQuant W4A8,TextVQA,0.7243,configs/experiments/track3_noisyquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | MQuant W4A8,ChartQA,0.6364,configs/experiments/track3_noisyquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | MQuant W4A8,MMBench-EN-Dev,71.8213,configs/experiments/track3_noisyquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | MQuant W4A8,GQA,0.575,configs/experiments/track3_noisyquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | MQuant W4A8,MME Total,1923.9621,configs/experiments/track3_noisyquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,NoisyQuant W4A8 | MQuant W4A8,VideoMME,54.3704,configs/experiments/track3_noisyquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W8A8 | BF16,TextVQA,0.8179,configs/experiments/track3_smoothquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W8A8 | BF16,ChartQA,0.8504,configs/experiments/track3_smoothquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W8A8 | BF16,MMBench-EN-Dev,84.5361,configs/experiments/track3_smoothquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W8A8 | BF16,GQA,0.6136,configs/experiments/track3_smoothquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W8A8 | BF16,MME Total,2363.0608,configs/experiments/track3_smoothquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W8A8 | BF16,VideoMME,64.4074,configs/experiments/track3_smoothquant_model-eval_w8.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | BF16,TextVQA,0.7418,configs/experiments/track3_smoothquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | BF16,ChartQA,0.7368,configs/experiments/track3_smoothquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | BF16,MMBench-EN-Dev,78.6082,configs/experiments/track3_smoothquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | BF16,GQA,0.5964,configs/experiments/track3_smoothquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | BF16,MME Total,2150.005,configs/experiments/track3_smoothquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | BF16,VideoMME,58.7407,configs/experiments/track3_smoothquant_model-eval_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | MQuant W4A8,TextVQA,0.7041,configs/experiments/track3_smoothquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | MQuant W4A8,ChartQA,0.5872,configs/experiments/track3_smoothquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | MQuant W4A8,MMBench-EN-Dev,71.8213,configs/experiments/track3_smoothquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | MQuant W4A8,GQA,0.5705,configs/experiments/track3_smoothquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | MQuant W4A8,MME Total,1920.8731,configs/experiments/track3_smoothquant_mquant_w4.json,paper_results/track3/track3_result_index.csv
+3,Qwen3-VL-8B,SmoothQuant W4A8 | MQuant W4A8,VideoMME,55.8889,configs/experiments/track3_smoothquant_mquant_w4.json,paper_results/track3/track3_result_index.csv

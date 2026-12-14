@@ -1,0 +1,2 @@
+index, name, pstate, clocks.current.sm [MHz], memory.used [MiB], utilization.gpu [%]
+0, NVIDIA A800 80GB PCIe, P0, 1095 MHz, 17 MiB, 0 %

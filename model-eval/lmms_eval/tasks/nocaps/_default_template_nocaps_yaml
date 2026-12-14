@@ -1,0 +1,3 @@
+lmms_eval_specific_kwargs:
+  default:
+    prompt: "Describe the image in one natural English sentence. Use the most specific object names you can identify, especially for uncommon objects, but do not guess beyond what is visible. Mention the main action or scene when relevant. Do not use prefixes such as 'This image shows' or 'The picture depicts'."

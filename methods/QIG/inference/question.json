@@ -1,0 +1,7 @@
+[
+    {
+        "id": "00001",
+        "image": "/path/to/MBQ/inference/data/00003.jpg",
+        "question": "Describe the image in detail.\n<image>"
+    }
+]

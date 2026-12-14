@@ -1,0 +1,32 @@
+{
+  "textvqa": {
+    "bf16": "paper_results/track3/samples/textvqa_bf16.jsonl",
+    "llm_only": "paper_results/track3/samples/textvqa_llm_only.jsonl",
+    "joint": "paper_results/track3/samples/textvqa_joint.jsonl"
+  },
+  "chartqa": {
+    "bf16": "paper_results/track3/samples/chartqa_bf16.jsonl",
+    "llm_only": "paper_results/track3/samples/chartqa_llm_only.jsonl",
+    "joint": "paper_results/track3/samples/chartqa_joint.jsonl"
+  },
+  "mmbench": {
+    "bf16": "paper_results/track3/samples/mmbench_bf16.jsonl",
+    "llm_only": "paper_results/track3/samples/mmbench_llm_only.jsonl",
+    "joint": "paper_results/track3/samples/mmbench_joint.jsonl"
+  },
+  "gqa": {
+    "bf16": "paper_results/track3/samples/gqa_bf16.jsonl",
+    "llm_only": "paper_results/track3/samples/gqa_llm_only.jsonl",
+    "joint": "paper_results/track3/samples/gqa_joint.jsonl"
+  },
+  "mme": {
+    "bf16": "paper_results/track3/samples/mme_bf16.jsonl",
+    "llm_only": "paper_results/track3/samples/mme_llm_only.jsonl",
+    "joint": "paper_results/track3/samples/mme_joint.jsonl"
+  },
+  "videomme": {
+    "bf16": "paper_results/track3/samples/videomme_bf16.jsonl",
+    "llm_only": "paper_results/track3/samples/videomme_llm_only.jsonl",
+    "joint": "paper_results/track3/samples/videomme_joint.jsonl"
+  }
+}

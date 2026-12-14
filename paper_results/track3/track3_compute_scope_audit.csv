@@ -1,0 +1,5 @@
+workload,bits,vision_scope,vit_reduction_pct,llm_reduction_pct,joint_reduction_pct,note
+mvbench,W8A8,vit_blocks_plus_patch,11.907110925439678,54.99497254725798,66.90208347269765,Same original-model matmul denominator; excludes padding and online overhead.
+mvbench,W8A8,vit_blocks_only,11.856075893345643,54.99497254725798,66.85104844060362,Same original-model matmul denominator; excludes padding and online overhead.
+mvbench,W4A8,vit_blocks_plus_patch,13.891629413012959,64.16080130513431,78.05243071814728,Same original-model matmul denominator; excludes padding and online overhead.
+mvbench,W4A8,vit_blocks_only,13.832088542236583,64.16080130513431,77.99288984737089,Same original-model matmul denominator; excludes padding and online overhead.

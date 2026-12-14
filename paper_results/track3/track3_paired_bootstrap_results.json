@@ -1,0 +1,136 @@
+{
+  "replicates": 10000,
+  "seed": 20261028,
+  "sampling": {
+    "textvqa_chartqa_gqa": "paired examples within each dataset",
+    "mmbench": "paired base questions with all circular variants kept together",
+    "mme": "paired question-ID pairs, resampled within category",
+    "videomme": "paired video clusters"
+  },
+  "point_estimate": {
+    "llm_only_macro_retention": 95.9963372067602,
+    "joint_macro_retention": 95.61805948214713,
+    "added_loss_pp": 0.37827772461307063
+  },
+  "bootstrap": {
+    "added_loss_mean_pp": 0.3797064389008186,
+    "added_loss_median_pp": 0.37737023850519336,
+    "added_loss_ci95_pp": [
+      -0.3815427787438551,
+      1.1389291145083145
+    ],
+    "probability_added_loss_le_0": 0.1644,
+    "probability_added_loss_lt_1pp": 0.9461
+  },
+  "tasks": {
+    "textvqa": {
+      "bf16_score": 0.8156,
+      "llm_only_score": 0.79384,
+      "joint_score": 0.7993,
+      "llm_only_retention": 97.3320255026974,
+      "joint_retention": 98.00147130946543,
+      "added_loss_pp": -0.6694458067680245,
+      "added_loss_ci95_pp": [
+        -1.4471539091596501,
+        0.10400317592609169
+      ]
+    },
+    "chartqa": {
+      "bf16_score": 0.8464,
+      "llm_only_score": 0.8116,
+      "joint_score": 0.814,
+      "llm_only_retention": 95.88846880907371,
+      "joint_retention": 96.17202268431001,
+      "added_loss_pp": -0.2835538752362936,
+      "added_loss_ci95_pp": [
+        -1.4825797217508139,
+        0.8604309372865439
+      ]
+    },
+    "mmbench": {
+      "bf16_score": 84.62199312714776,
+      "llm_only_score": 79.8109965635739,
+      "joint_score": 79.72508591065292,
+      "llm_only_retention": 94.31472081218276,
+      "joint_retention": 94.21319796954315,
+      "added_loss_pp": 0.10152284263961064,
+      "added_loss_ci95_pp": [
+        -1.6145307769929222,
+        1.832993890020362
+      ]
+    },
+    "gqa": {
+      "bf16_score": 0.6167912227699157,
+      "llm_only_score": 0.6004134202575926,
+      "joint_score": 0.5945301319764669,
+      "llm_only_retention": 97.34467646300592,
+      "joint_retention": 96.39082237690127,
+      "added_loss_pp": 0.9538540861046556,
+      "added_loss_ci95_pp": [
+        0.14292964899937036,
+        1.7501246818826515
+      ]
+    },
+    "mme": {
+      "bf16_score": 2374.6515606242497,
+      "llm_only_score": 2185.023009203682,
+      "joint_score": 2222.9485794317725,
+      "llm_only_retention": 92.01446837233172,
+      "joint_retention": 93.61156879990438,
+      "added_loss_pp": -1.5971004275726557,
+      "added_loss_ci95_pp": [
+        -4.4195073167864365,
+        1.1081206507940573
+      ]
+    },
+    "videomme": {
+      "bf16_score": 64.07407407407408,
+      "llm_only_score": 62.03703703703704,
+      "joint_score": 60.88888888888889,
+      "llm_only_retention": 96.82080924855491,
+      "joint_retention": 95.02890173410405,
+      "added_loss_pp": 1.7919075144508554,
+      "added_loss_ci95_pp": [
+        -0.05750513998561999,
+        3.6760909998984004
+      ]
+    }
+  },
+  "mmbench_unresolved_predictions_scored_incorrect": {
+    "bf16": 4,
+    "llm_only": 1,
+    "joint": 3
+  },
+  "inputs": {
+    "textvqa": {
+      "bf16": "paper_results/track3/samples/textvqa_bf16.jsonl",
+      "llm_only": "paper_results/track3/samples/textvqa_llm_only.jsonl",
+      "joint": "paper_results/track3/samples/textvqa_joint.jsonl"
+    },
+    "chartqa": {
+      "bf16": "paper_results/track3/samples/chartqa_bf16.jsonl",
+      "llm_only": "paper_results/track3/samples/chartqa_llm_only.jsonl",
+      "joint": "paper_results/track3/samples/chartqa_joint.jsonl"
+    },
+    "mmbench": {
+      "bf16": "paper_results/track3/samples/mmbench_bf16.jsonl",
+      "llm_only": "paper_results/track3/samples/mmbench_llm_only.jsonl",
+      "joint": "paper_results/track3/samples/mmbench_joint.jsonl"
+    },
+    "gqa": {
+      "bf16": "paper_results/track3/samples/gqa_bf16.jsonl",
+      "llm_only": "paper_results/track3/samples/gqa_llm_only.jsonl",
+      "joint": "paper_results/track3/samples/gqa_joint.jsonl"
+    },
+    "mme": {
+      "bf16": "paper_results/track3/samples/mme_bf16.jsonl",
+      "llm_only": "paper_results/track3/samples/mme_llm_only.jsonl",
+      "joint": "paper_results/track3/samples/mme_joint.jsonl"
+    },
+    "videomme": {
+      "bf16": "paper_results/track3/samples/videomme_bf16.jsonl",
+      "llm_only": "paper_results/track3/samples/videomme_llm_only.jsonl",
+      "joint": "paper_results/track3/samples/videomme_joint.jsonl"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "results": {
+    "textvqa_val": {
+      "alias": "textvqa_val",
+      "exact_match,none": 0.7040800000000037,
+      "exact_match_stderr,none": 0.006069731381849449,
+      "exact_match_stderr_clt,none": 0.0060697313818495755,
+      "exact_match_stderr_clustered,none": "N/A",
+      "submission,none": null,
+      "submission_stderr,none": "N/A",
+      "submission_stderr_clt,none": "N/A",
+      "submission_stderr_clustered,none": "N/A"
+    }
+  }
+}

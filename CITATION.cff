@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use MMQuantBench, please cite the paper."
+type: software
+repository-code: "https://github.com/jenssen-hao/MMQuantBench"
+title: "MMQuantBench: Benchmarking Quantization Performance and Deployment Efficiency in Multimodal Large Language Models"
+authors:
+  - family-names: Jin
+    given-names: Shenghao
+  - family-names: Ding
+    given-names: Yifu
+  - family-names: Yan
+    given-names: Jin
+  - family-names: Zhang
+    given-names: Renpeng
+  - family-names: Du
+    given-names: Jinyang
+  - family-names: Wang
+    given-names: Zining
+  - family-names: Zheng
+    given-names: Xingyu
+  - family-names: Guo
+    given-names: Jinyang
+  - family-names: Liu
+    given-names: Xianglong
+preferred-citation:
+  type: conference-paper
+  title: "MMQuantBench: Benchmarking Quantization Performance and Deployment Efficiency in Multimodal Large Language Models"
+  authors:
+    - family-names: Jin
+      given-names: Shenghao
+    - family-names: Ding
+      given-names: Yifu
+    - family-names: Yan
+      given-names: Jin
+    - family-names: Zhang
+      given-names: Renpeng
+    - family-names: Du
+      given-names: Jinyang
+    - family-names: Wang
+      given-names: Zining
+    - family-names: Zheng
+      given-names: Xingyu
+    - family-names: Guo
+      given-names: Jinyang
+    - family-names: Liu
+      given-names: Xianglong
+  year: 2027
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"

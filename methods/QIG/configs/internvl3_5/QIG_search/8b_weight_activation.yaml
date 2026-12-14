@@ -1,0 +1,21 @@
+model: internvl3_5
+model_args: pretrained="/path/to/models/InternVL3_5-8B-Instruct"
+
+calib_data: coco
+n_samples: 128
+micro_batch_size: 1
+data_path: "/path/to/benchmark/methods/MBQ/data/coco/coco.json"
+image_folder: "/path/to/benchmark/methods/MBQ/data"
+few_shot_format: False
+interleave_format: False
+text_data_path: ""
+
+method: qig
+run_process: True
+w_bit: 4
+a_bit: 8
+w_group: 128
+reweight: True
+distort: True
+loss_mode: mae
+scale_path: scale_cache/qig/InternVL3_5-8B-Instruct_w4a8_coco128.pt

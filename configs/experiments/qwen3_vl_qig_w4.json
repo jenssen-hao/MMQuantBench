@@ -1,0 +1,21 @@
+{
+  "entry": "run_benchmark.py",
+  "args": [
+    "--method",
+    "qig",
+    "--model",
+    "qwen3_vl",
+    "--model-path",
+    "${MODEL_PATH}",
+    "--w-bits",
+    "4",
+    "--a-bits",
+    "8",
+    "--output-dir",
+    "outputs/qwen3_vl/qig/w4a8",
+    "--gpu",
+    "${GPU_IDS}",
+    "--scale-path",
+    "${SCALE_PATH}"
+  ]
+}

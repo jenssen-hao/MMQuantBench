@@ -1,0 +1,2892 @@
+{
+  "protocol": {
+    "selection_sha256": "0794bb591c77d532005723ad4dcaa0aa04fe31f5501347577e24945247aafaa2",
+    "gpu_precheck": {
+      "raw": "0, NVIDIA A800 80GB PCIe, P0, 1095, 17, 0",
+      "index": 0,
+      "name": "NVIDIA A800 80GB PCIe",
+      "pstate": "P0",
+      "sm_clock_mhz": 1095,
+      "memory_used_mib": 17,
+      "utilization_percent": 0
+    },
+    "runner": "graph",
+    "samples": 1,
+    "repeats": 10,
+    "warmup": 1,
+    "max_new_tokens": 16,
+    "cache_capacity": 335,
+    "use_cache": true,
+    "attention": "sdpa",
+    "tpot": "(generation_gpu_ms - ttft_ms) / 15",
+    "python_gc": "disabled for all six; collect before each paired block"
+  },
+  "model_metadata": {
+    "bf16": {
+      "model_load_seconds": 3.8109108188655227,
+      "resident_allocated_bytes": 17547810816,
+      "resident_reserved_bytes": 17723031552
+    },
+    "qig": {
+      "scale_path": "QIG_code/scale_cache/qig/Qwen3-VL-8B-Instruct_w8a8_coco128.pt",
+      "scale_fingerprint": "42f0013d0128de2cf928bb581404c6a5553434d831e0c5ac9e08ab080aff9dff",
+      "scale_record_count": 108,
+      "packed_checkpoint": "deployment/e2e/checkpoints/qwen3vl8b_qig_cutlass_affine_w8a8_v3.pt",
+      "kernel_backend": "cutlass_affine_w8a8",
+      "model_load_seconds": 12.727886355947703,
+      "resident_allocated_bytes": 28158476288,
+      "resident_reserved_bytes": 28357689344
+    },
+    "mbq": {
+      "scale_path": "MBQ/scale_cache/mbq/qwen3vl_8B_w8a8.pt",
+      "scale_fingerprint": "d3000c71eae62245718c321955b9fee079c24bedbc87213bbf2caa3145cd4c15",
+      "scale_record_count": 108,
+      "packed_checkpoint": "deployment/e2e/checkpoints/qwen3vl8b_mbq_cutlass_affine_w8a8_v3.pt",
+      "kernel_backend": "cutlass_affine_w8a8",
+      "model_load_seconds": 13.236881184857339,
+      "resident_allocated_bytes": 38772819968,
+      "resident_reserved_bytes": 38994444288
+    },
+    "mquant": {
+      "checkpoint": "deployment/e2e/checkpoints/qwen3vl8b_mquant_signed_gptq_w8a8_v2.pt",
+      "backend": "mquant_signed_cutlass_prefill_static_dp4a_m1",
+      "weight_quantization": "original_gptq_signed_int8_fp32_weight_scale",
+      "activation_bounds": [
+        -128,
+        127
+      ],
+      "static_scales_reused": 252
+    },
+    "masquant_split": {
+      "model_load_seconds": 10.84686610288918,
+      "resident_allocated_bytes": 66958716928,
+      "resident_reserved_bytes": 67092086784,
+      "checkpoint": "deployment/e2e/checkpoints/qwen3vl8b_masquant_split_w8a8_v1.pt",
+      "checkpoint_metadata": {
+        "format": "qwen3vl_masquant_mquant_track5",
+        "version": 1,
+        "method": "masquant_split",
+        "backend": "track5_cutlass_affine_w8a8",
+        "quantization_scheme": "w8a8_symmetric_logical_signed_encoded_affine",
+        "rounding_mode": "nearest_even_before_storage_offset",
+        "scale_fingerprint": "57796dc7767b99e75cd531961c64e0d266c96131839e37fb4b47a2018434b71b",
+        "source_fingerprints": {
+          "activation_scales": "5742acc8c4bd9e545c019245b56021b1afb71ba97afe0eb6fb2c92ff0d776cf9",
+          "smooth_parameters": "25d633baaa07d22346e856a7670f17eadb0e4a33f4effe8717f7fd434c632c62"
+        },
+        "model_signature": {
+          "model_type": "qwen3_vl",
+          "hidden_size": 4096,
+          "intermediate_size": 12288,
+          "num_hidden_layers": 36,
+          "num_attention_heads": 32,
+          "num_key_value_heads": 8,
+          "head_dim": 128
+        },
+        "layer_count": 36,
+        "complete": true,
+        "fallback_allowed": false
+      },
+      "backend": "track5_cutlass_affine_w8a8",
+      "fallback": false
+    },
+    "masquant_cmc": {
+      "model_load_seconds": 7.60779578005895,
+      "resident_allocated_bytes": 78383126528,
+      "resident_reserved_bytes": 78538342400,
+      "checkpoint": "deployment/e2e/checkpoints/qwen3vl8b_masquant_cmc_w8a8_v1.pt",
+      "checkpoint_metadata": {
+        "format": "qwen3vl_masquant_mquant_track5",
+        "version": 1,
+        "method": "masquant_cmc",
+        "backend": "track5_cutlass_affine_w8a8",
+        "quantization_scheme": "w8a8_symmetric_logical_signed_encoded_affine",
+        "rounding_mode": "nearest_even_before_storage_offset",
+        "scale_fingerprint": "57796dc7767b99e75cd531961c64e0d266c96131839e37fb4b47a2018434b71b",
+        "source_fingerprints": {
+          "activation_scales": "5742acc8c4bd9e545c019245b56021b1afb71ba97afe0eb6fb2c92ff0d776cf9",
+          "smooth_parameters": "25d633baaa07d22346e856a7670f17eadb0e4a33f4effe8717f7fd434c632c62",
+          "cmc_adapters": "3cb51e54e0d377574689e8b7f6b92f78f5e26b5255e92cbd296a14fc4fd5fb2f",
+          "cmc_white_matrix": "34f03680915d1508b3e2bd9580d16f5edab21e0455d38b1f6211f0d80c03518f"
+        },
+        "model_signature": {
+          "model_type": "qwen3_vl",
+          "hidden_size": 4096,
+          "intermediate_size": 12288,
+          "num_hidden_layers": 36,
+          "num_attention_heads": 32,
+          "num_key_value_heads": 8,
+          "head_dim": 128
+        },
+        "layer_count": 36,
+        "complete": true,
+        "fallback_allowed": false
+      },
+      "backend": "track5_cutlass_affine_w8a8",
+      "fallback": false
+    }
+  },
+  "model_resident_bytes": {
+    "bf16": 17623078912,
+    "qig": 10671694848,
+    "mbq": 10672571392,
+    "mquant": 10669861888,
+    "masquant_split": 17645078016,
+    "masquant_cmc": 11482404352
+  },
+  "validations": [
+    {
+      "variant": "bf16",
+      "sample_id": "000000076674",
+      "prefill_forward_ms": 101.72393798828125,
+      "ttft_ms": 104.34355163574219,
+      "generation_gpu_ms": 406.6013488769531,
+      "generation_wall_ms": 406.9819201249629,
+      "tpot_ms": 20.150519816080728,
+      "decode_tokens_per_second": 49.62651133207837,
+      "peak_allocated_bytes": 17688573440,
+      "process_peak_allocated_bytes": 78830181376,
+      "dormant_model_bytes_subtracted": 61141607936,
+      "output_tokens": 16,
+      "model_forward_calls": 16,
+      "graph_replay_calls": 15,
+      "graph_capture_calls": 0,
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water",
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "fallback": false,
+      "cache_validation": [
+        {
+          "length": 279,
+          "cache_type": "StaticCache",
+          "seen": 0
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 279
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 280
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 281
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 282
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 283
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 284
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 285
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 286
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 287
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 288
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 289
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 290
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 291
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 292
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 293
+        }
+      ]
+    },
+    {
+      "variant": "qig",
+      "sample_id": "000000076674",
+      "prefill_forward_ms": 90.46819305419922,
+      "ttft_ms": 93.00962829589844,
+      "generation_gpu_ms": 325.5870056152344,
+      "generation_wall_ms": 325.92195784673095,
+      "tpot_ms": 15.505158487955729,
+      "decode_tokens_per_second": 64.49466484181966,
+      "peak_allocated_bytes": 10746800640,
+      "process_peak_allocated_bytes": 78839793152,
+      "dormant_model_bytes_subtracted": 68092992512,
+      "output_tokens": 16,
+      "model_forward_calls": 16,
+      "graph_replay_calls": 15,
+      "graph_capture_calls": 0,
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water",
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "fallback": false,
+      "cache_validation": [
+        {
+          "length": 279,
+          "cache_type": "StaticCache",
+          "seen": 0
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 279
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 280
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 281
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 282
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 283
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 284
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 285
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 286
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 287
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 288
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 289
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 290
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 291
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 292
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 293
+        }
+      ]
+    },
+    {
+      "variant": "mbq",
+      "sample_id": "000000076674",
+      "prefill_forward_ms": 90.43702697753906,
+      "ttft_ms": 92.97833251953125,
+      "generation_gpu_ms": 324.1009521484375,
+      "generation_wall_ms": 324.42130194976926,
+      "tpot_ms": 15.408174641927083,
+      "decode_tokens_per_second": 64.90061433227181,
+      "peak_allocated_bytes": 10747677184,
+      "process_peak_allocated_bytes": 78839793664,
+      "dormant_model_bytes_subtracted": 68092116480,
+      "output_tokens": 16,
+      "model_forward_calls": 16,
+      "graph_replay_calls": 15,
+      "graph_capture_calls": 0,
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water",
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "fallback": false,
+      "cache_validation": [
+        {
+          "length": 279,
+          "cache_type": "StaticCache",
+          "seen": 0
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 279
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 280
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 281
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 282
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 283
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 284
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 285
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 286
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 287
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 288
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 289
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 290
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 291
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 292
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 293
+        }
+      ]
+    },
+    {
+      "variant": "mquant",
+      "sample_id": "000000076674",
+      "prefill_forward_ms": 94.16960144042969,
+      "ttft_ms": 96.75408172607422,
+      "generation_gpu_ms": 327.73541259765625,
+      "generation_wall_ms": 327.9231288470328,
+      "tpot_ms": 15.398755391438803,
+      "decode_tokens_per_second": 64.94031332921665,
+      "peak_allocated_bytes": 10746769920,
+      "process_peak_allocated_bytes": 78841596416,
+      "dormant_model_bytes_subtracted": 68094826496,
+      "output_tokens": 16,
+      "model_forward_calls": 16,
+      "graph_replay_calls": 15,
+      "graph_capture_calls": 0,
+      "output": "A weathered wooden bench sits invitingly on a paved path, facing a serene",
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        41192,
+        398,
+        389,
+        264,
+        62575,
+        1815,
+        11,
+        12880,
+        264,
+        94763
+      ],
+      "fallback": false,
+      "cache_validation": [
+        {
+          "length": 279,
+          "cache_type": "StaticCache",
+          "seen": 0
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 279
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 280
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 281
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 282
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 283
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 284
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 285
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 286
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 287
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 288
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 289
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 290
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 291
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 292
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 293
+        }
+      ]
+    },
+    {
+      "variant": "masquant_split",
+      "sample_id": "000000076674",
+      "prefill_forward_ms": 131.61471557617188,
+      "ttft_ms": 134.24490356445312,
+      "generation_gpu_ms": 392.6157531738281,
+      "generation_wall_ms": 392.78832799755037,
+      "tpot_ms": 17.224723307291665,
+      "decode_tokens_per_second": 58.05608497505876,
+      "peak_allocated_bytes": 17711121408,
+      "process_peak_allocated_bytes": 78830732288,
+      "dormant_model_bytes_subtracted": 61119610880,
+      "output_tokens": 16,
+      "model_forward_calls": 16,
+      "graph_replay_calls": 15,
+      "graph_capture_calls": 0,
+      "output": "A weathered wooden bench sits invitingly on a paved path beside tall grasses",
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        41192,
+        398,
+        389,
+        264,
+        62575,
+        1815,
+        29388,
+        16217,
+        16359,
+        288
+      ],
+      "fallback": false,
+      "cache_validation": [
+        {
+          "length": 279,
+          "cache_type": "StaticCache",
+          "seen": 0
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 279
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 280
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 281
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 282
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 283
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 284
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 285
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 286
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 287
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 288
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 289
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 290
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 291
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 292
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 293
+        }
+      ]
+    },
+    {
+      "variant": "masquant_cmc",
+      "sample_id": "000000076674",
+      "prefill_forward_ms": 130.51699829101562,
+      "ttft_ms": 133.23770141601562,
+      "generation_gpu_ms": 382.5498962402344,
+      "generation_wall_ms": 382.7316330280155,
+      "tpot_ms": 16.62081298828125,
+      "decode_tokens_per_second": 60.165528648030914,
+      "peak_allocated_bytes": 11547898880,
+      "process_peak_allocated_bytes": 78830183936,
+      "dormant_model_bytes_subtracted": 67282285056,
+      "output_tokens": 16,
+      "model_forward_calls": 16,
+      "graph_replay_calls": 15,
+      "graph_capture_calls": 0,
+      "output": "A weathered wooden bench sits alone on a paved path overlooking a calm sea,",
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        7484,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        9396,
+        11
+      ],
+      "fallback": false,
+      "cache_validation": [
+        {
+          "length": 279,
+          "cache_type": "StaticCache",
+          "seen": 0
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 279
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 280
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 281
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 282
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 283
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 284
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 285
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 286
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 287
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 288
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 289
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 290
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 291
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 292
+        },
+        {
+          "length": 1,
+          "cache_type": "StaticCache",
+          "seen": 293
+        }
+      ]
+    }
+  ],
+  "setup_validation": [
+    {
+      "variant": "bf16",
+      "eager_static_equals_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ]
+    },
+    {
+      "variant": "qig",
+      "eager_static_equals_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ]
+    },
+    {
+      "variant": "mbq",
+      "eager_static_equals_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ]
+    },
+    {
+      "variant": "mquant",
+      "eager_static_equals_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        41192,
+        398,
+        389,
+        264,
+        62575,
+        1815,
+        11,
+        12880,
+        264,
+        94763
+      ]
+    },
+    {
+      "variant": "masquant_split",
+      "eager_static_equals_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        41192,
+        398,
+        389,
+        264,
+        62575,
+        1815,
+        29388,
+        16217,
+        16359,
+        288
+      ]
+    },
+    {
+      "variant": "masquant_cmc",
+      "eager_static_equals_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        7484,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        9396,
+        11
+      ]
+    }
+  ],
+  "cache_comparisons": [
+    {
+      "variant": "bf16",
+      "sample_id": "000000076674",
+      "cache_type": "static",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water"
+    },
+    {
+      "variant": "bf16",
+      "sample_id": "000000076674",
+      "cache_type": "dynamic",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water"
+    },
+    {
+      "variant": "qig",
+      "sample_id": "000000076674",
+      "cache_type": "static",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water"
+    },
+    {
+      "variant": "qig",
+      "sample_id": "000000076674",
+      "cache_type": "dynamic",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water"
+    },
+    {
+      "variant": "mbq",
+      "sample_id": "000000076674",
+      "cache_type": "static",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water"
+    },
+    {
+      "variant": "mbq",
+      "sample_id": "000000076674",
+      "cache_type": "dynamic",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water"
+    },
+    {
+      "variant": "mquant",
+      "sample_id": "000000076674",
+      "cache_type": "static",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        41192,
+        398,
+        389,
+        264,
+        62575,
+        1815,
+        11,
+        12880,
+        264,
+        94763
+      ],
+      "output": "A weathered wooden bench sits invitingly on a paved path, facing a serene"
+    },
+    {
+      "variant": "mquant",
+      "sample_id": "000000076674",
+      "cache_type": "dynamic",
+      "tokens_equal_to_graph": false,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        7484,
+        389,
+        264,
+        62575,
+        1815,
+        29388,
+        16217,
+        16359,
+        288,
+        11
+      ],
+      "output": "A weathered wooden bench sits alone on a paved path beside tall grasses,"
+    },
+    {
+      "variant": "masquant_split",
+      "sample_id": "000000076674",
+      "cache_type": "static",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        41192,
+        398,
+        389,
+        264,
+        62575,
+        1815,
+        29388,
+        16217,
+        16359,
+        288
+      ],
+      "output": "A weathered wooden bench sits invitingly on a paved path beside tall grasses"
+    },
+    {
+      "variant": "masquant_split",
+      "sample_id": "000000076674",
+      "cache_type": "dynamic",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        41192,
+        398,
+        389,
+        264,
+        62575,
+        1815,
+        29388,
+        16217,
+        16359,
+        288
+      ],
+      "output": "A weathered wooden bench sits invitingly on a paved path beside tall grasses"
+    },
+    {
+      "variant": "masquant_cmc",
+      "sample_id": "000000076674",
+      "cache_type": "static",
+      "tokens_equal_to_graph": true,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        7484,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        9396,
+        11
+      ],
+      "output": "A weathered wooden bench sits alone on a paved path overlooking a calm sea,"
+    },
+    {
+      "variant": "masquant_cmc",
+      "sample_id": "000000076674",
+      "cache_type": "dynamic",
+      "tokens_equal_to_graph": false,
+      "output_ids": [
+        32,
+        9104,
+        291,
+        22360,
+        13425,
+        23011,
+        389,
+        264,
+        62575,
+        1815,
+        52224,
+        264,
+        19300,
+        2487,
+        315,
+        3015
+      ],
+      "output": "A weathered wooden bench sits on a paved path overlooking a calm body of water"
+    }
+  ],
+  "clock_checks": [
+    {
+      "sample_id": "000000076674",
+      "repeat": 0,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 1,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 2,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 3,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 4,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 5,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 6,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 7,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 8,
+      "sm_mhz": 1095
+    },
+    {
+      "sample_id": "000000076674",
+      "repeat": 9,
+      "sm_mhz": 1095
+    }
+  ],
+  "dispatch_proofs": {
+    "bf16": {
+      "target_quantized_operators": 0,
+      "fallback": false
+    },
+    "qig": {
+      "target_quantized_operators": 144,
+      "int8_weight_buffers": 144,
+      "bf16_decoder_linear_modules": 0,
+      "fallback": false,
+      "eager_operator_calls": 2304,
+      "every_operator_called_16_times": true
+    },
+    "mbq": {
+      "target_quantized_operators": 144,
+      "int8_weight_buffers": 144,
+      "bf16_decoder_linear_modules": 0,
+      "fallback": false,
+      "eager_operator_calls": 2304,
+      "every_operator_called_16_times": true
+    },
+    "mquant": {
+      "target_quantized_operators": 144,
+      "int8_weight_buffers": 144,
+      "bf16_decoder_linear_modules": 0,
+      "fallback": false,
+      "eager_operator_calls": 2304,
+      "every_operator_called_16_times": true
+    },
+    "masquant_split": {
+      "target_quantized_operators": 144,
+      "int8_weight_buffers": 252,
+      "bf16_decoder_linear_modules": 0,
+      "fallback": false,
+      "eager_operator_calls": 2304,
+      "every_operator_called_16_times": true
+    },
+    "masquant_cmc": {
+      "target_quantized_operators": 144,
+      "int8_weight_buffers": 252,
+      "bf16_decoder_linear_modules": 0,
+      "fallback": false,
+      "eager_operator_calls": 2304,
+      "every_operator_called_16_times": true
+    }
+  },
+  "source_sha256": {
+    "export_mquant_signed_gptq.py": "7cfa938a43c8b148f16c0cbd1bb584f79583ef5ea8b79fdccfc407039d2a5573",
+    "mquant_signed_kernel.cu": "1cbfb39ef90be1d0b8a18162526055ed2ca67bc3f94f0d0b89958b9cddb901aa",
+    "mquant_signed_backend.py": "b496ac9b77c17202fe1dcff0f8fdfa496b9b65b8ca2195b9d7e27a2ad66196ce",
+    "benchmark_signed_unified.py": "6b9f9a3162c56cf52c46837df10b922ceb504cb5f58c2400f55e8f13c9ad9521",
+    "audit_mquant_signed.py": "6ed5030f82cb55e5b5cdcf9cf2d0db4fe84f36af4d0c3ec61b8082d241807f00",
+    "report_signed_unified.py": "b5bf048eb8ec1ba71e8e022b1a2eb440c3f9eed492d5da0ed9e8259de11d9527",
+    "graph_decode_runner.py": "69da7f7983650d75ea2cb0df292856e41ff50b271b55ac71362eb9dfee04b7a4",
+    "benchmark_decode_optimization.py": "7212225edde18ef3bb3d6ecbde5c52fe335c23c6530b26772d0a0ac88cb367cf",
+    "fused_decode_runtime.py": "c5863e76dbae46fa103e9b1c52a528180df5acc42cc82a06ba4d775330f696f8",
+    "fused_decode_kernel.cu": "ac9a7086cc392929afc59e6ab729eae466b02a4f6ec0e611825051ab7b945544",
+    "masquant_prefill_kernels.py": "c00461e1692babba59f2e1fc400aa2e28302d9ce00ea445b5c2a8c8c9a1d4db3",
+    "masquant_optimized_runtime.py": "4e521be08776a703f68fadd5c67c01c3c4682d2a37aa8415a53612d39fbbaec7"
+  },
+  "summary": {
+    "variants": {
+      "bf16": {
+        "prefill_forward_ms": {
+          "median": 80.42107009887695,
+          "mean": 80.78033905029297,
+          "stdev": 0.9163545029089049,
+          "min": 80.20150756835938,
+          "max": 83.2077407836914,
+          "samples": [
+            83.2077407836914,
+            80.30099487304688,
+            80.430908203125,
+            80.20150756835938,
+            80.55558776855469,
+            80.36275482177734,
+            80.4112319946289,
+            80.54185485839844,
+            81.4119644165039,
+            80.37884521484375
+          ]
+        },
+        "ttft_ms": {
+          "median": 83.00384140014648,
+          "mean": 83.3244010925293,
+          "stdev": 1.113140312504257,
+          "min": 82.46195220947266,
+          "max": 86.146240234375,
+          "samples": [
+            86.146240234375,
+            82.58048248291016,
+            83.06893157958984,
+            82.46195220947266,
+            83.2099838256836,
+            82.75910186767578,
+            83.04345703125,
+            82.96422576904297,
+            84.28585815429688,
+            82.7237777709961
+          ]
+        },
+        "tpot_ms": {
+          "median": 19.84719746907552,
+          "mean": 19.88046432495117,
+          "stdev": 0.09983848677026948,
+          "min": 19.768238830566407,
+          "max": 20.040079752604168,
+          "samples": [
+            20.040079752604168,
+            19.85550486246745,
+            19.838890075683594,
+            19.768238830566407,
+            19.801868184407553,
+            19.951867167154948,
+            19.7732421875,
+            19.964825948079426,
+            20.000423177083334,
+            19.809703063964843
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 50.38495620134668,
+          "mean": 50.30177574551358,
+          "stdev": 0.2521662714228941,
+          "min": 49.900001015218116,
+          "max": 50.58619579472916,
+          "samples": [
+            49.900001015218116,
+            50.36386669221816,
+            50.4060457104752,
+            50.58619579472916,
+            50.500285664330555,
+            50.120622376947985,
+            50.57339562816701,
+            50.088090054008106,
+            49.99894207967605,
+            50.480312439365434
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": 380.5326690673828,
+          "mean": 381.5313659667969,
+          "stdev": 2.4132520904057495,
+          "min": 378.98553466796875,
+          "max": 386.7474365234375,
+          "samples": [
+            386.7474365234375,
+            380.4130554199219,
+            380.65228271484375,
+            378.98553466796875,
+            380.2380065917969,
+            382.037109375,
+            379.64208984375,
+            382.4366149902344,
+            384.2922058105469,
+            379.86932373046875
+          ]
+        },
+        "generation_wall_ms": {
+          "median": 380.5871894583106,
+          "mean": 381.5858592046425,
+          "stdev": 2.4183178175692563,
+          "min": 379.031402990222,
+          "max": 386.8159679695964,
+          "samples": [
+            386.8159679695964,
+            380.46506396494806,
+            380.70931495167315,
+            379.031402990222,
+            380.29582402668893,
+            382.0861850399524,
+            379.6985470689833,
+            382.48638599179685,
+            384.35307308100164,
+            379.91682696156204
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": 17688517120.0,
+          "mean": 17688517120.0,
+          "stdev": 0.0,
+          "min": 17688517120,
+          "max": 17688517120,
+          "samples": [
+            17688517120,
+            17688517120,
+            17688517120,
+            17688517120,
+            17688517120,
+            17688517120,
+            17688517120,
+            17688517120,
+            17688517120,
+            17688517120
+          ]
+        }
+      },
+      "qig": {
+        "prefill_forward_ms": {
+          "median": 72.1443862915039,
+          "mean": 72.3130599975586,
+          "stdev": 0.5349831309223348,
+          "min": 71.69542694091797,
+          "max": 73.32617950439453,
+          "samples": [
+            73.32617950439453,
+            71.69542694091797,
+            72.50048065185547,
+            71.81193542480469,
+            71.9649887084961,
+            72.136962890625,
+            73.12422180175781,
+            72.15180969238281,
+            72.09964752197266,
+            72.3189468383789
+          ]
+        },
+        "ttft_ms": {
+          "median": 74.62003326416016,
+          "mean": 74.72526321411132,
+          "stdev": 0.594570327513888,
+          "min": 73.94950103759766,
+          "max": 75.98582458496094,
+          "samples": [
+            75.98582458496094,
+            73.94950103759766,
+            74.87452697753906,
+            74.14876556396484,
+            74.35282897949219,
+            74.57123565673828,
+            75.39107513427734,
+            74.66883087158203,
+            74.5617904663086,
+            74.74825286865234
+          ]
+        },
+        "tpot_ms": {
+          "median": 15.224603017171225,
+          "mean": 15.250712229410809,
+          "stdev": 0.09834545350607395,
+          "min": 15.146206156412761,
+          "max": 15.415594991048177,
+          "samples": [
+            15.367483520507813,
+            15.150579325358073,
+            15.180007934570312,
+            15.146206156412761,
+            15.254247029622396,
+            15.303224182128906,
+            15.162624613444011,
+            15.332195536295574,
+            15.415594991048177,
+            15.194959004720053
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 65.68340666308245,
+          "mean": 65.57315600165411,
+          "stdev": 0.42178442101543046,
+          "min": 64.86937420065195,
+          "max": 66.02313408870441,
+          "samples": [
+            65.0724628183597,
+            66.00407671053632,
+            65.87611839929556,
+            66.02313408870441,
+            65.55551369124208,
+            65.34570676732288,
+            65.95164264063791,
+            65.2222310648675,
+            64.86937420065195,
+            65.81129963492282
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": 302.9984893798828,
+          "mean": 303.48594665527344,
+          "stdev": 1.7631267204755994,
+          "min": 301.20819091796875,
+          "max": 306.4980773925781,
+          "samples": [
+            306.4980773925781,
+            301.20819091796875,
+            302.57464599609375,
+            301.34185791015625,
+            303.1665344238281,
+            304.1195983886719,
+            302.8304443359375,
+            304.6517639160156,
+            305.79571533203125,
+            302.6726379394531
+          ]
+        },
+        "generation_wall_ms": {
+          "median": 303.04561904631555,
+          "mean": 303.5337793175131,
+          "stdev": 1.7648985756430324,
+          "min": 301.25407595187426,
+          "max": 306.54775304719806,
+          "samples": [
+            306.54775304719806,
+            301.25407595187426,
+            302.62211500667036,
+            301.3868781272322,
+            303.2154510729015,
+            304.16685598902404,
+            302.8757870197296,
+            304.702928988263,
+            305.84627692587674,
+            302.7196710463613
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": 10737133056.0,
+          "mean": 10737133056.0,
+          "stdev": 0.0,
+          "min": 10737133056,
+          "max": 10737133056,
+          "samples": [
+            10737133056,
+            10737133056,
+            10737133056,
+            10737133056,
+            10737133056,
+            10737133056,
+            10737133056,
+            10737133056,
+            10737133056,
+            10737133056
+          ]
+        }
+      },
+      "mbq": {
+        "prefill_forward_ms": {
+          "median": 72.22467041015625,
+          "mean": 72.14267501831054,
+          "stdev": 0.27341291779878385,
+          "min": 71.7155532836914,
+          "max": 72.57839965820312,
+          "samples": [
+            72.57839965820312,
+            71.83894348144531,
+            72.26799774169922,
+            71.7155532836914,
+            71.94303894042969,
+            72.40048217773438,
+            72.27753448486328,
+            72.29148864746094,
+            71.93196868896484,
+            72.18134307861328
+          ]
+        },
+        "ttft_ms": {
+          "median": 74.58492660522461,
+          "mean": 74.53136978149413,
+          "stdev": 0.30428227424011617,
+          "min": 74.02620697021484,
+          "max": 75.04003143310547,
+          "samples": [
+            75.04003143310547,
+            74.14300537109375,
+            74.59513854980469,
+            74.02620697021484,
+            74.37760162353516,
+            74.79523468017578,
+            74.58124542236328,
+            74.75657653808594,
+            74.41004943847656,
+            74.58860778808594
+          ]
+        },
+        "tpot_ms": {
+          "median": 15.145255533854167,
+          "mean": 15.173076731363931,
+          "stdev": 0.10244804304719213,
+          "min": 15.035984293619792,
+          "max": 15.311561584472656,
+          "samples": [
+            15.252787780761718,
+            15.035984293619792,
+            15.131912231445312,
+            15.03637949625651,
+            15.129373677571614,
+            15.311561584472656,
+            15.110324605305989,
+            15.281096394856771,
+            15.282748413085937,
+            15.158598836263021
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 66.02732941447971,
+          "mean": 65.90891514803289,
+          "stdev": 0.44496610080976484,
+          "min": 65.31012493291949,
+          "max": 66.50711921961299,
+          "samples": [
+            65.56178545021757,
+            66.50711921961299,
+            66.08550094031875,
+            66.50537120647708,
+            66.09658941020406,
+            65.31012493291949,
+            66.17991513225667,
+            65.44033059935245,
+            65.43325670032915,
+            65.96915788864067
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": 301.7707061767578,
+          "mean": 302.1275207519531,
+          "stdev": 1.7764860774361058,
+          "min": 299.5718994140625,
+          "max": 304.4686584472656,
+          "samples": [
+            303.83184814453125,
+            299.6827697753906,
+            301.5738220214844,
+            299.5718994140625,
+            301.3182067871094,
+            304.4686584472656,
+            301.2361145019531,
+            303.9730224609375,
+            303.6512756347656,
+            301.96759033203125
+          ]
+        },
+        "generation_wall_ms": {
+          "median": 301.81996151804924,
+          "mean": 302.17669752892107,
+          "stdev": 1.7764467499622851,
+          "min": 299.618863966316,
+          "max": 304.5158931054175,
+          "samples": [
+            303.88138303533196,
+            299.7353801038116,
+            301.6255800612271,
+            299.618863966316,
+            301.3656078837812,
+            304.5158931054175,
+            301.28419515676796,
+            304.0220830589533,
+            303.7036459427327,
+            302.0143429748714
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": 10738009600.0,
+          "mean": 10738009600.0,
+          "stdev": 0.0,
+          "min": 10738009600,
+          "max": 10738009600,
+          "samples": [
+            10738009600,
+            10738009600,
+            10738009600,
+            10738009600,
+            10738009600,
+            10738009600,
+            10738009600,
+            10738009600,
+            10738009600,
+            10738009600
+          ]
+        }
+      },
+      "mquant": {
+        "prefill_forward_ms": {
+          "median": 76.70259475708008,
+          "mean": 76.6938232421875,
+          "stdev": 0.3481909219885082,
+          "min": 76.10460662841797,
+          "max": 77.31836700439453,
+          "samples": [
+            77.31836700439453,
+            76.706787109375,
+            76.71282958984375,
+            76.29318237304688,
+            76.10460662841797,
+            76.6015396118164,
+            76.89170837402344,
+            77.05062103271484,
+            76.69840240478516,
+            76.56018829345703
+          ]
+        },
+        "ttft_ms": {
+          "median": 79.07022476196289,
+          "mean": 79.10581512451172,
+          "stdev": 0.40363849837358,
+          "min": 78.39430236816406,
+          "max": 79.76812744140625,
+          "samples": [
+            79.76812744140625,
+            79.08493041992188,
+            79.0555191040039,
+            78.64995574951172,
+            78.39430236816406,
+            78.99951934814453,
+            79.32447814941406,
+            79.58819580078125,
+            79.19315338134766,
+            78.99996948242188
+          ]
+        },
+        "tpot_ms": {
+          "median": 15.224851735432942,
+          "mean": 15.19432342529297,
+          "stdev": 0.08274272841543964,
+          "min": 15.057979838053386,
+          "max": 15.304073079427083,
+          "samples": [
+            15.281473795572916,
+            15.134818522135417,
+            15.133581034342448,
+            15.057979838053386,
+            15.097215779622395,
+            15.235379536946615,
+            15.214323933919271,
+            15.304073079427083,
+            15.247590637207031,
+            15.236798095703126
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 65.68211602537335,
+          "mean": 65.81581214442227,
+          "stdev": 0.3590307053183825,
+          "min": 65.3420821248088,
+          "max": 66.40997071020614,
+          "samples": [
+            65.43871444452581,
+            66.07281075339297,
+            66.0782135920581,
+            66.40997071020614,
+            66.23737877216799,
+            65.63669763361958,
+            65.72753441712713,
+            65.3420821248088,
+            65.58413219461764,
+            65.6305868016986
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": 307.53477478027344,
+          "mean": 307.0206665039062,
+          "stdev": 1.5888977185138438,
+          "min": 304.5196533203125,
+          "max": 309.1492919921875,
+          "samples": [
+            308.990234375,
+            306.1072082519531,
+            306.0592346191406,
+            304.5196533203125,
+            304.8525390625,
+            307.53021240234375,
+            307.5393371582031,
+            309.1492919921875,
+            307.9070129394531,
+            307.55194091796875
+          ]
+        },
+        "generation_wall_ms": {
+          "median": 307.58239852730185,
+          "mean": 307.0688603213057,
+          "stdev": 1.591216609096797,
+          "min": 304.5660180505365,
+          "max": 309.2002528719604,
+          "samples": [
+            309.0429790318012,
+            306.15275097079575,
+            306.1066819354892,
+            304.5660180505365,
+            304.8965681809932,
+            307.57699999958277,
+            307.5877970550209,
+            309.2002528719604,
+            307.9564089421183,
+            307.6021461747587
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": 10739379712.0,
+          "mean": 10739379712.0,
+          "stdev": 0.0,
+          "min": 10739379712,
+          "max": 10739379712,
+          "samples": [
+            10739379712,
+            10739379712,
+            10739379712,
+            10739379712,
+            10739379712,
+            10739379712,
+            10739379712,
+            10739379712,
+            10739379712,
+            10739379712
+          ]
+        }
+      },
+      "masquant_split": {
+        "prefill_forward_ms": {
+          "median": 107.48518371582031,
+          "mean": 107.82863388061523,
+          "stdev": 1.587712516010867,
+          "min": 106.50931549072266,
+          "max": 111.6395492553711,
+          "samples": [
+            108.9617919921875,
+            108.51840209960938,
+            106.76121520996094,
+            106.50931549072266,
+            106.53388977050781,
+            107.70329284667969,
+            107.26707458496094,
+            111.6395492553711,
+            106.59737396240234,
+            107.79443359375
+          ]
+        },
+        "ttft_ms": {
+          "median": 109.93555068969727,
+          "mean": 110.29191284179687,
+          "stdev": 1.6236020800143052,
+          "min": 108.85485076904297,
+          "max": 114.14806365966797,
+          "samples": [
+            111.50425720214844,
+            110.98540496826172,
+            109.27632141113281,
+            108.85485076904297,
+            108.9369888305664,
+            110.15567779541016,
+            109.71542358398438,
+            114.14806365966797,
+            109.0191650390625,
+            110.3229751586914
+          ]
+        },
+        "tpot_ms": {
+          "median": 17.02737986246745,
+          "mean": 17.014291788736976,
+          "stdev": 0.07445979846022449,
+          "min": 16.849625142415366,
+          "max": 17.09266611735026,
+          "samples": [
+            17.08484395345052,
+            16.985400899251303,
+            16.966205851236978,
+            16.97694549560547,
+            16.849625142415366,
+            17.00204416910807,
+            17.073262532552082,
+            17.09266611735026,
+            17.059208170572916,
+            17.052715555826822
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 58.72907176811228,
+          "mean": 58.775135675066814,
+          "stdev": 0.2582825433807416,
+          "min": 58.50462374532254,
+          "max": 59.34850131963539,
+          "samples": [
+            58.53140963561661,
+            58.87408875018539,
+            58.94069709917445,
+            58.90341111472925,
+            59.34850131963539,
+            58.81645701267814,
+            58.57111364001979,
+            58.50462374532254,
+            58.61936790976014,
+            58.64168652354641
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": 365.47637939453125,
+          "mean": 365.50628967285155,
+          "stdev": 2.4290589243804104,
+          "min": 361.6813659667969,
+          "max": 370.5380554199219,
+          "samples": [
+            367.77691650390625,
+            365.76641845703125,
+            363.7694091796875,
+            363.509033203125,
+            361.6813659667969,
+            365.18634033203125,
+            365.8143615722656,
+            370.5380554199219,
+            364.90728759765625,
+            366.11370849609375
+          ]
+        },
+        "generation_wall_ms": {
+          "median": 365.5258760554716,
+          "mean": 365.5570567352697,
+          "stdev": 2.43090470609486,
+          "min": 361.7283191997558,
+          "max": 370.5921829678118,
+          "samples": [
+            367.826655972749,
+            365.8154031727463,
+            363.82116307504475,
+            363.55550098232925,
+            361.7283191997558,
+            365.2363489381969,
+            365.8693260513246,
+            370.5921829678118,
+            364.9569689296186,
+            366.16869806312025
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": 17710516224.0,
+          "mean": 17710516224.0,
+          "stdev": 0.0,
+          "min": 17710516224,
+          "max": 17710516224,
+          "samples": [
+            17710516224,
+            17710516224,
+            17710516224,
+            17710516224,
+            17710516224,
+            17710516224,
+            17710516224,
+            17710516224,
+            17710516224,
+            17710516224
+          ]
+        }
+      },
+      "masquant_cmc": {
+        "prefill_forward_ms": {
+          "median": 101.95097351074219,
+          "mean": 102.34163131713868,
+          "stdev": 1.4737033458235633,
+          "min": 101.38623809814453,
+          "max": 106.40383911132812,
+          "samples": [
+            102.71027374267578,
+            101.61151885986328,
+            101.86649322509766,
+            101.5541763305664,
+            101.38623809814453,
+            101.74668884277344,
+            106.40383911132812,
+            102.06208038330078,
+            102.03545379638672,
+            102.03955078125
+          ]
+        },
+        "ttft_ms": {
+          "median": 104.45366668701172,
+          "mean": 105.03523864746094,
+          "stdev": 1.885336042868147,
+          "min": 103.68879699707031,
+          "max": 110.2808609008789,
+          "samples": [
+            105.18313598632812,
+            104.29132843017578,
+            104.3064956665039,
+            104.18943786621094,
+            103.68879699707031,
+            104.42630767822266,
+            110.2808609008789,
+            104.72589111328125,
+            104.48102569580078,
+            104.77910614013672
+          ]
+        },
+        "tpot_ms": {
+          "median": 16.448013051350912,
+          "mean": 16.419933268229165,
+          "stdev": 0.07933708957756777,
+          "min": 16.26166534423828,
+          "max": 16.501295471191405,
+          "samples": [
+            16.465647379557293,
+            16.501295471191405,
+            16.26166534423828,
+            16.287169392903646,
+            16.42894592285156,
+            16.43942209879557,
+            16.44170684814453,
+            16.45431925455729,
+            16.460896301269532,
+            16.45826466878255
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 60.797626064327645,
+          "mean": 60.90287458756319,
+          "stdev": 0.29601775175986894,
+          "min": 60.60130259141401,
+          "max": 61.49431677699068,
+          "samples": [
+            60.732504282919166,
+            60.60130259141401,
+            61.49431677699068,
+            61.39802293919176,
+            60.86817770877602,
+            60.8293888915514,
+            60.8209360035422,
+            60.774316125113096,
+            60.75003339416432,
+            60.75974716196929
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": 351.4675750732422,
+          "mean": 351.33423767089846,
+          "stdev": 2.3889588431199837,
+          "min": 348.2314758300781,
+          "max": 356.9064636230469,
+          "samples": [
+            352.1678466796875,
+            351.8107604980469,
+            348.2314758300781,
+            348.4969787597656,
+            350.12298583984375,
+            351.01763916015625,
+            356.9064636230469,
+            351.5406799316406,
+            351.39447021484375,
+            351.653076171875
+          ]
+        },
+        "generation_wall_ms": {
+          "median": 351.52219503652304,
+          "mean": 351.38889972586185,
+          "stdev": 2.39196658412126,
+          "min": 348.2781311031431,
+          "max": 356.96674906648695,
+          "samples": [
+            352.21826494671404,
+            351.8697989638895,
+            348.2781311031431,
+            348.5523471608758,
+            350.16923397779465,
+            351.07619501650333,
+            356.96674906648695,
+            351.6015380155295,
+            351.4428520575166,
+            351.71388695016503
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": 11547842560.0,
+          "mean": 11547842560.0,
+          "stdev": 0.0,
+          "min": 11547842560,
+          "max": 11547842560,
+          "samples": [
+            11547842560,
+            11547842560,
+            11547842560,
+            11547842560,
+            11547842560,
+            11547842560,
+            11547842560,
+            11547842560,
+            11547842560,
+            11547842560
+          ]
+        }
+      }
+    },
+    "paired": {
+      "qig": {
+        "prefill_forward_ms": {
+          "median": -8.389808654785156,
+          "mean": -8.467279052734375,
+          "stdev": 0.72004146541692,
+          "min": -9.881561279296875,
+          "max": -7.287010192871094,
+          "samples": [
+            -9.881561279296875,
+            -8.605567932128906,
+            -7.930427551269531,
+            -8.389572143554688,
+            -8.590599060058594,
+            -8.225791931152344,
+            -7.287010192871094,
+            -8.390045166015625,
+            -9.31231689453125,
+            -8.059898376464844
+          ]
+        },
+        "ttft_ms": {
+          "median": -8.304290771484375,
+          "mean": -8.599137878417968,
+          "stdev": 0.7861907791485051,
+          "min": -10.160415649414062,
+          "max": -7.652381896972656,
+          "samples": [
+            -10.160415649414062,
+            -8.6309814453125,
+            -8.194404602050781,
+            -8.313186645507812,
+            -8.857154846191406,
+            -8.1878662109375,
+            -7.652381896972656,
+            -8.295394897460938,
+            -9.724067687988281,
+            -7.97552490234375
+          ]
+        },
+        "tpot_ms": {
+          "median": -4.627331542968749,
+          "mean": -4.629752095540364,
+          "stdev": 0.044863974568310636,
+          "min": -4.704925537109375,
+          "max": -4.547621154785157,
+          "samples": [
+            -4.672596232096355,
+            -4.704925537109375,
+            -4.658882141113281,
+            -4.622032674153646,
+            -4.547621154785157,
+            -4.648642985026042,
+            -4.610617574055988,
+            -4.632630411783852,
+            -4.584828186035157,
+            -4.61474405924479
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 15.27803579296614,
+          "mean": 15.271380256140537,
+          "stdev": 0.2251273719149123,
+          "min": 14.870432120975899,
+          "max": 15.640210018318164,
+          "samples": [
+            15.17246180314158,
+            15.640210018318164,
+            15.470072688820366,
+            15.436938293975253,
+            15.055228026911529,
+            15.225084390374896,
+            15.3782470124709,
+            15.134141010859395,
+            14.870432120975899,
+            15.330987195557384
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": -77.85118103027344,
+          "mean": -78.04541931152343,
+          "stdev": 1.0457819980648695,
+          "min": -80.24935913085938,
+          "max": -76.8116455078125,
+          "samples": [
+            -80.24935913085938,
+            -79.20486450195312,
+            -78.07763671875,
+            -77.6436767578125,
+            -77.07147216796875,
+            -77.91751098632812,
+            -76.8116455078125,
+            -77.78485107421875,
+            -78.49649047851562,
+            -77.19668579101562
+          ]
+        },
+        "generation_wall_ms": {
+          "median": -77.8513930272311,
+          "mean": -78.05207988712937,
+          "stdev": 1.0490493899745494,
+          "min": -80.26821492239833,
+          "max": -76.8227600492537,
+          "samples": [
+            -80.26821492239833,
+            -79.2109880130738,
+            -78.0871999450028,
+            -77.64452486298978,
+            -77.08037295378745,
+            -77.91932905092835,
+            -76.8227600492537,
+            -77.78345700353384,
+            -78.5067961551249,
+            -77.19715591520071
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": -6951384064.0,
+          "mean": -6951384064.0,
+          "stdev": 0.0,
+          "min": -6951384064,
+          "max": -6951384064,
+          "samples": [
+            -6951384064,
+            -6951384064,
+            -6951384064,
+            -6951384064,
+            -6951384064,
+            -6951384064,
+            -6951384064,
+            -6951384064,
+            -6951384064,
+            -6951384064
+          ]
+        }
+      },
+      "mbq": {
+        "prefill_forward_ms": {
+          "median": -8.356208801269531,
+          "mean": -8.637664031982421,
+          "stdev": 0.8171804902171773,
+          "min": -10.629341125488281,
+          "max": -7.962272644042969,
+          "samples": [
+            -10.629341125488281,
+            -8.462051391601562,
+            -8.162910461425781,
+            -8.485954284667969,
+            -8.612548828125,
+            -7.962272644042969,
+            -8.133697509765625,
+            -8.2503662109375,
+            -9.479995727539062,
+            -8.197502136230469
+          ]
+        },
+        "ttft_ms": {
+          "median": -8.449844360351562,
+          "mean": -8.793031311035156,
+          "stdev": 0.9691427617551561,
+          "min": -11.106208801269531,
+          "max": -7.9638671875,
+          "samples": [
+            -11.106208801269531,
+            -8.437477111816406,
+            -8.473793029785156,
+            -8.435745239257812,
+            -8.832382202148438,
+            -7.9638671875,
+            -8.462211608886719,
+            -8.207649230957031,
+            -9.875808715820312,
+            -8.135169982910156
+          ]
+        },
+        "tpot_ms": {
+          "median": -4.695353698730468,
+          "mean": -4.7073875935872405,
+          "stdev": 0.05877074047267799,
+          "min": -4.819520568847656,
+          "max": -4.640305582682291,
+          "samples": [
+            -4.78729197184245,
+            -4.819520568847656,
+            -4.706977844238281,
+            -4.731859334309897,
+            -4.672494506835939,
+            -4.640305582682291,
+            -4.6629175821940105,
+            -4.683729553222655,
+            -4.7176747639973975,
+            -4.651104227701822
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 15.60141162498158,
+          "mean": 15.607139402519312,
+          "stdev": 0.27413967151581214,
+          "min": 15.189502555971508,
+          "max": 16.14325252739483,
+          "samples": [
+            15.661784434999454,
+            16.14325252739483,
+            15.679455229843555,
+            15.919175411747922,
+            15.596303745873506,
+            15.189502555971508,
+            15.606519504089654,
+            15.352240545344344,
+            15.434314620653105,
+            15.488845449275232
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": -78.99913024902344,
+          "mean": -79.40384521484376,
+          "stdev": 1.6147674703450339,
+          "min": -82.91558837890625,
+          "max": -77.56845092773438,
+          "samples": [
+            -82.91558837890625,
+            -80.73028564453125,
+            -79.07846069335938,
+            -79.41363525390625,
+            -78.9197998046875,
+            -77.56845092773438,
+            -78.40597534179688,
+            -78.46359252929688,
+            -80.64093017578125,
+            -77.9017333984375
+          ]
+        },
+        "generation_wall_ms": {
+          "median": -79.0069755166769,
+          "mean": -79.4091616757214,
+          "stdev": 1.6186370579159501,
+          "min": -82.93458493426442,
+          "max": -77.57029193453491,
+          "samples": [
+            -82.93458493426442,
+            -80.72968386113644,
+            -79.08373489044607,
+            -79.41253902390599,
+            -78.93021614290774,
+            -77.57029193453491,
+            -78.41435191221535,
+            -78.46430293284357,
+            -80.64942713826895,
+            -77.90248398669064
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": -6950507520.0,
+          "mean": -6950507520.0,
+          "stdev": 0.0,
+          "min": -6950507520,
+          "max": -6950507520,
+          "samples": [
+            -6950507520,
+            -6950507520,
+            -6950507520,
+            -6950507520,
+            -6950507520,
+            -6950507520,
+            -6950507520,
+            -6950507520,
+            -6950507520,
+            -6950507520
+          ]
+        }
+      },
+      "mquant": {
+        "prefill_forward_ms": {
+          "median": -3.789936065673828,
+          "mean": -4.086515808105469,
+          "stdev": 0.7483012982948575,
+          "min": -5.889373779296875,
+          "max": -3.4912338256835938,
+          "samples": [
+            -5.889373779296875,
+            -3.594207763671875,
+            -3.71807861328125,
+            -3.9083251953125,
+            -4.450981140136719,
+            -3.7612152099609375,
+            -3.5195236206054688,
+            -3.4912338256835938,
+            -4.71356201171875,
+            -3.8186569213867188
+          ]
+        },
+        "ttft_ms": {
+          "median": -3.7857894897460938,
+          "mean": -4.218585968017578,
+          "stdev": 0.9386366594024572,
+          "min": -6.37811279296875,
+          "max": -3.3760299682617188,
+          "samples": [
+            -6.37811279296875,
+            -3.4955520629882812,
+            -4.0134124755859375,
+            -3.8119964599609375,
+            -4.815681457519531,
+            -3.75958251953125,
+            -3.7189788818359375,
+            -3.3760299682617188,
+            -5.092704772949219,
+            -3.7238082885742188
+          ]
+        },
+        "tpot_ms": {
+          "median": -4.707784016927083,
+          "mean": -4.686140899658203,
+          "stdev": 0.06892635101212961,
+          "min": -4.758605957031252,
+          "max": -4.558918253580728,
+          "samples": [
+            -4.758605957031252,
+            -4.720686340332032,
+            -4.705309041341145,
+            -4.710258992513021,
+            -4.704652404785158,
+            -4.7164876302083325,
+            -4.558918253580728,
+            -4.660752868652343,
+            -4.752832539876303,
+            -4.572904968261717
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 15.561951772124644,
+          "mean": 15.514036398908697,
+          "stdev": 0.245817215793413,
+          "min": 15.150274362333164,
+          "max": 15.823774915476982,
+          "samples": [
+            15.538713429307698,
+            15.708944061174812,
+            15.672167881582908,
+            15.823774915476982,
+            15.737093107837431,
+            15.516075256671591,
+            15.154138788960118,
+            15.253992070800692,
+            15.58519011494159,
+            15.150274362333164
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": -74.48638916015625,
+          "mean": -74.51069946289063,
+          "stdev": 1.731248389112597,
+          "min": -77.7572021484375,
+          "max": -72.10275268554688,
+          "samples": [
+            -77.7572021484375,
+            -74.30584716796875,
+            -74.59304809570312,
+            -74.46588134765625,
+            -75.38546752929688,
+            -74.50689697265625,
+            -72.10275268554688,
+            -73.28732299804688,
+            -76.38519287109375,
+            -72.3173828125
+          ]
+        },
+        "generation_wall_ms": {
+          "median": -74.48728499002755,
+          "mean": -74.51699888333678,
+          "stdev": 1.7359023838394045,
+          "min": -77.77298893779516,
+          "max": -72.11075001396239,
+          "samples": [
+            -77.77298893779516,
+            -74.31231299415231,
+            -74.60263301618397,
+            -74.46538493968546,
+            -75.39925584569573,
+            -74.50918504036963,
+            -72.11075001396239,
+            -73.28613311983645,
+            -76.39666413888335,
+            -72.31468078680336
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": -6949137408.0,
+          "mean": -6949137408.0,
+          "stdev": 0.0,
+          "min": -6949137408,
+          "max": -6949137408,
+          "samples": [
+            -6949137408,
+            -6949137408,
+            -6949137408,
+            -6949137408,
+            -6949137408,
+            -6949137408,
+            -6949137408,
+            -6949137408,
+            -6949137408,
+            -6949137408
+          ]
+        }
+      },
+      "masquant_split": {
+        "prefill_forward_ms": {
+          "median": 26.593074798583984,
+          "mean": 27.048294830322266,
+          "stdev": 1.6791508869257983,
+          "min": 25.185409545898438,
+          "max": 31.097694396972656,
+          "samples": [
+            25.754051208496094,
+            28.2174072265625,
+            26.330307006835938,
+            26.30780792236328,
+            25.978302001953125,
+            27.340538024902344,
+            26.85584259033203,
+            31.097694396972656,
+            25.185409545898438,
+            27.41558837890625
+          ]
+        },
+        "ttft_ms": {
+          "median": 26.532432556152344,
+          "mean": 26.96751174926758,
+          "stdev": 1.8421905134739613,
+          "min": 24.733306884765625,
+          "max": 31.183837890625,
+          "samples": [
+            25.358016967773438,
+            28.404922485351562,
+            26.20738983154297,
+            26.392898559570312,
+            25.727005004882812,
+            27.396575927734375,
+            26.671966552734375,
+            31.183837890625,
+            24.733306884765625,
+            27.599197387695312
+          ]
+        },
+        "tpot_ms": {
+          "median": -2.8724220275878913,
+          "mean": -2.866172536214193,
+          "stdev": 0.09019190263032786,
+          "min": -2.955235799153648,
+          "max": -2.699979654947917,
+          "samples": [
+            -2.955235799153648,
+            -2.8701039632161454,
+            -2.8726842244466155,
+            -2.791293334960937,
+            -2.952243041992187,
+            -2.9498229980468764,
+            -2.699979654947917,
+            -2.872159830729167,
+            -2.9412150065104186,
+            -2.756987508138021
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 8.522436723333243,
+          "mean": 8.473359929553235,
+          "stdev": 0.2566700864059772,
+          "min": 7.9977180118527755,
+          "max": 8.848215655304834,
+          "samples": [
+            8.631408620398496,
+            8.510222057967233,
+            8.534651388699253,
+            8.317215320000095,
+            8.848215655304834,
+            8.695834635730158,
+            7.9977180118527755,
+            8.416533691314434,
+            8.620425830084095,
+            8.161374084180977
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": -16.16363525390625,
+          "mean": -16.02507629394531,
+          "stdev": 2.5165792585625613,
+          "min": -19.384918212890625,
+          "max": -11.8985595703125,
+          "samples": [
+            -18.97052001953125,
+            -14.646636962890625,
+            -16.88287353515625,
+            -15.47650146484375,
+            -18.556640625,
+            -16.85076904296875,
+            -13.827728271484375,
+            -11.8985595703125,
+            -19.384918212890625,
+            -13.755615234375
+          ]
+        },
+        "generation_wall_ms": {
+          "median": -16.162869054824114,
+          "mean": -16.02880246937275,
+          "stdev": 2.523295867823077,
+          "min": -19.396104151383042,
+          "max": -11.894203023985028,
+          "samples": [
+            -18.98931199684739,
+            -14.649660792201757,
+            -16.8881518766284,
+            -15.475902007892728,
+            -18.567504826933146,
+            -16.8498361017555,
+            -13.82922101765871,
+            -11.894203023985028,
+            -19.396104151383042,
+            -13.748128898441792
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": 21999104.0,
+          "mean": 21999104.0,
+          "stdev": 0.0,
+          "min": 21999104,
+          "max": 21999104,
+          "samples": [
+            21999104,
+            21999104,
+            21999104,
+            21999104,
+            21999104,
+            21999104,
+            21999104,
+            21999104,
+            21999104,
+            21999104
+          ]
+        }
+      },
+      "masquant_cmc": {
+        "prefill_forward_ms": {
+          "median": 21.368301391601562,
+          "mean": 21.561292266845705,
+          "stdev": 1.6817183447188513,
+          "min": 19.502532958984375,
+          "max": 25.99260711669922,
+          "samples": [
+            19.502532958984375,
+            21.310523986816406,
+            21.435585021972656,
+            21.35266876220703,
+            20.830650329589844,
+            21.383934020996094,
+            25.99260711669922,
+            21.520225524902344,
+            20.623489379882812,
+            21.66070556640625
+          ]
+        },
+        "ttft_ms": {
+          "median": 21.68902587890625,
+          "mean": 21.71083755493164,
+          "stdev": 2.1565266754402295,
+          "min": 19.036895751953125,
+          "max": 27.237403869628906,
+          "samples": [
+            19.036895751953125,
+            21.710845947265625,
+            21.237564086914062,
+            21.72748565673828,
+            20.47881317138672,
+            21.667205810546875,
+            27.237403869628906,
+            21.76166534423828,
+            20.195167541503906,
+            22.055328369140625
+          ]
+        },
+        "tpot_ms": {
+          "median": -3.495788065592448,
+          "mean": -3.460531056722006,
+          "stdev": 0.09773343475372832,
+          "min": -3.5772247314453125,
+          "max": -3.3315353393554688,
+          "samples": [
+            -3.574432373046875,
+            -3.3542093912760436,
+            -3.5772247314453125,
+            -3.481069437662761,
+            -3.372922261555992,
+            -3.5124450683593764,
+            -3.3315353393554688,
+            -3.510506693522135,
+            -3.5395268758138023,
+            -3.351438395182292
+          ]
+        },
+        "decode_tokens_per_second": {
+          "median": 10.697496292854204,
+          "mean": 10.601098842049618,
+          "stdev": 0.2965983925403818,
+          "min": 10.237435899195852,
+          "max": 11.088271066515482,
+          "samples": [
+            10.83250326770105,
+            10.237435899195852,
+            11.088271066515482,
+            10.811827144462605,
+            10.367892044445462,
+            10.708766514603418,
+            10.247540375375188,
+            10.68622607110499,
+            10.75109131448827,
+            10.279434722603852
+          ]
+        },
+        "generation_gpu_ms": {
+          "median": -30.692245483398438,
+          "mean": -30.197128295898438,
+          "stdev": 3.2462224114677536,
+          "min": -34.57958984375,
+          "max": -22.735626220703125,
+          "samples": [
+            -34.57958984375,
+            -28.602294921875,
+            -32.420806884765625,
+            -30.488555908203125,
+            -30.115020751953125,
+            -31.01947021484375,
+            -22.735626220703125,
+            -30.89593505859375,
+            -32.897735595703125,
+            -28.21624755859375
+          ]
+        },
+        "generation_wall_ms": {
+          "median": -30.68195190280676,
+          "mean": -30.196959478780627,
+          "stdev": 3.2525033888064883,
+          "min": -34.59770302288234,
+          "max": -22.73179800249636,
+          "samples": [
+            -34.59770302288234,
+            -28.59526500105858,
+            -32.431183848530054,
+            -30.47905582934618,
+            -30.126590048894286,
+            -31.009990023449063,
+            -22.73179800249636,
+            -30.884847976267338,
+            -32.910221023485065,
+            -28.202940011397004
+          ]
+        },
+        "peak_allocated_bytes": {
+          "median": -6140674560.0,
+          "mean": -6140674560.0,
+          "stdev": 0.0,
+          "min": -6140674560,
+          "max": -6140674560,
+          "samples": [
+            -6140674560,
+            -6140674560,
+            -6140674560,
+            -6140674560,
+            -6140674560,
+            -6140674560,
+            -6140674560,
+            -6140674560,
+            -6140674560,
+            -6140674560
+          ]
+        }
+      }
+    }
+  }
+}

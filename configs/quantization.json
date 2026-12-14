@@ -1,0 +1,92 @@
+{
+  "llm": {
+    "mbq": {
+      "weights": "symmetric absmax per output channel",
+      "activations": "dynamic per token",
+      "scale_samples": 128
+    },
+    "qig": {
+      "activations": "dynamic per token",
+      "calibration_micro_batch_size": 1,
+      "scale_samples": 128,
+      "calibration_search_group_size": 128,
+      "evaluation_weight_granularity": "per output channel",
+      "evaluation_weight_scheme": "symmetric absmax"
+    },
+    "masquant": {
+      "group_size": 0,
+      "symmetric": true,
+      "epochs": 2,
+      "samples": 128,
+      "vision_loss_weight": 0.5,
+      "inference_mode": "split_scales"
+    },
+    "mquant": {
+      "weight_group_size": -1,
+      "activation_group_size": -1,
+      "weight_clip": true,
+      "activation_ordering": true,
+      "online_hadamard": true,
+      "static_activations": true,
+      "gptq_samples": 128,
+      "static_samples": 256,
+      "seed": 42
+    }
+  },
+  "vision": {
+    "gptq": {
+      "coverage": "ViT block linears",
+      "patch": "BF16",
+      "mergers": "BF16",
+      "activation": "dynamic per token symmetric A8",
+      "weight_group_size": -1,
+      "act_order": true,
+      "percdamp": 0.01
+    },
+    "smoothquant": {
+      "coverage": "ViT block linears",
+      "patch": "BF16",
+      "mergers": "BF16",
+      "activation": "dynamic per token symmetric A8",
+      "alpha": 0.5
+    },
+    "noisyquant": {
+      "coverage": "ViT block linears",
+      "patch": "BF16",
+      "mergers": "BF16",
+      "activation": "static signed A8 with fixed noisy bias",
+      "seed": 42,
+      "clip_steps": 64,
+      "mean_steps": 40,
+      "noise_steps": 80,
+      "tokens_per_linear": 512,
+      "output_channels_for_search": 256
+    },
+    "mquant": {
+      "coverage": "ViT block linears and patch projection",
+      "mergers": "BF16",
+      "activation": "static A8",
+      "online_hadamard": true
+    }
+  },
+  "excluded_llm_modules": [
+    "embedding",
+    "lm_head",
+    "vision encoder",
+    "mergers"
+  ],
+  "e2e": {
+    "model": "Qwen3-VL-8B-Instruct",
+    "hardware": "A800 80GB PCIe",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "sm_clock_mhz": 1095,
+    "samples": 8,
+    "repeats": 3,
+    "output_tokens": 16,
+    "static_cache_slots": 335,
+    "attention": "sdpa",
+    "runner": "CUDA Graph decode",
+    "selection_manifest": "configs/e2e_samples.jsonl"
+  }
+}

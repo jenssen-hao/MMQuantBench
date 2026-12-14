@@ -1,0 +1,33 @@
+method,bit_width,capability,worst_dataset,retention
+MBQ,W8A8,Description,COCO,99.777529
+MBQ,W8A8,Text-centric,ChartQA,99.854531
+MBQ,W8A8,Visual reasoning,MME,99.255258
+MBQ,W8A8,Video-temporal,VideoMME,99.776740
+MASQuant,W8A8,Description,COCO,99.809387
+MASQuant,W8A8,Text-centric,ChartQA,97.751073
+MASQuant,W8A8,Visual reasoning,MMBench,98.917204
+MASQuant,W8A8,Video-temporal,VideoMME,98.508532
+MQuant,W8A8,Description,COCO,99.574475
+MQuant,W8A8,Text-centric,TextVQA,98.168241
+MQuant,W8A8,Visual reasoning,MME,95.249692
+MQuant,W8A8,Video-temporal,VideoMME,96.199792
+QIG,W8A8,Description,COCO,99.742708
+QIG,W8A8,Text-centric,ChartQA,99.802245
+QIG,W8A8,Visual reasoning,MME,99.490751
+QIG,W8A8,Video-temporal,VideoMME,99.620361
+MBQ,W4A8,Description,COCO,98.912353
+MBQ,W4A8,Text-centric,ChartQA,91.137092
+MBQ,W4A8,Visual reasoning,GQA,91.443885
+MBQ,W4A8,Video-temporal,VideoMME,92.917146
+MASQuant,W4A8,Description,COCO,98.946674
+MASQuant,W4A8,Text-centric,ChartQA,87.576125
+MASQuant,W4A8,Visual reasoning,MMBench,85.464021
+MASQuant,W4A8,Video-temporal,VideoMME,85.930198
+MQuant,W4A8,Description,COCO,99.516740
+MQuant,W4A8,Text-centric,ChartQA,96.083601
+MQuant,W4A8,Visual reasoning,MME,92.925874
+MQuant,W4A8,Video-temporal,MVBench,94.851909
+QIG,W4A8,Description,COCO,98.739725
+QIG,W4A8,Text-centric,ChartQA,90.912016
+QIG,W4A8,Visual reasoning,GQA,90.591647
+QIG,W4A8,Video-temporal,VideoMME,91.644588

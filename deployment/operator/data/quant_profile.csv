@@ -1,0 +1,5 @@
+metric,dynamic,static
+Latency,36.93,33.82
+Instructions,11.227136,9.359360
+Compute SOL,69.86,62.01
+DRAM SOL,58.57,64.27

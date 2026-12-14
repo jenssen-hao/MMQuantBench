@@ -1,0 +1,11 @@
+{
+  "results": {
+    "gqa": {
+      "alias": "gqa",
+      "exact_match,none": 0.5964382254730481,
+      "exact_match_stderr,none": 0.004374709464950826,
+      "exact_match_stderr_clt,none": 0.004374709464950554,
+      "exact_match_stderr_clustered,none": "N/A"
+    }
+  }
+}

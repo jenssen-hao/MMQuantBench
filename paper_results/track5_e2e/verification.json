@@ -1,0 +1,26 @@
+{
+  "formal_generations": 144,
+  "paired_generations": 60,
+  "all_methods_formal_faster_pairs": 24,
+  "all_methods_precheck_faster_pairs": 10,
+  "source_weight_elements": 6945767424,
+  "weight_reconstruction_differences": 0,
+  "static_scales_equal": 252,
+  "original_activation_code_and_signed_cutlass_projection_checks": 14,
+  "down_hadamard_exact_checks": 2,
+  "original_fakequant_exact_captions": 5,
+  "original_fakequant_captions": 8,
+  "graph_eager_static_equal": 48,
+  "graph_eager_dynamic_equal": 35,
+  "unittest_passed": 53,
+  "unittest_skipped": 0,
+  "all_six_same_cache_and_generation_protocol": true,
+  "selection_sha256": "0794bb591c77d532005723ad4dcaa0aa04fe31f5501347577e24945247aafaa2",
+  "tpot_definition": "(generation_gpu_ms - ttft_ms) / 15",
+  "weight_code_provenance": {
+    "direct_or_resumed_capture": 62,
+    "unique_grid_recovery": 190
+  },
+  "limitation": "Historical FP32 weight quantizer scales were not saved; evidence proves exact original BF16 weight reconstruction using replayed scales.",
+  "rebuttal_md_sha256": "6016f687e5a1a06f03a312f5bc54e20ec7841903a043a7b9b710f8bb729bc815"
+}

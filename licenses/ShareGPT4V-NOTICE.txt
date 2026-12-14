@@ -1,0 +1,37 @@
+ShareGPT4V calibration text attribution
+
+Applies to the text in:
+  configs/mbq_qig_coco_128.json
+  configs/masquant_coco_128.json
+
+Source dataset: ShareGPT4V
+Authors: Lin Chen, Jisong Li, Xiaoyi Dong, Pan Zhang, Conghui He,
+         Jiaqi Wang, Feng Zhao, Dahua Lin
+Paper: ShareGPT4V: Improving Large Multi-Modal Models with Better Captions
+       https://arxiv.org/abs/2311.12793 (2023)
+Dataset: https://huggingface.co/datasets/Lin-Chen/ShareGPT4V
+Source file: share-captioner_coco_lcs_sam_1246k_1107.json
+Project: https://github.com/InternLM/InternLM-XComposer/tree/main/projects/ShareGPT4V
+
+MMQuantBench selects 128 records for each calibration recipe, fixes their
+order and uses repository-relative COCO image paths. The supplied records
+include conversation/caption text; image files are downloaded separately.
+
+The upstream project states:
+"The data and checkpoint is intended and licensed for research use only.
+They are also restricted to uses that follow the license agreement of
+LLaMA, Vicuna and GPT-4. The dataset is CC BY NC 4.0 (allowing only
+non-commercial use) and models trained using the dataset should not be
+used outside of research purposes."
+
+License: Creative Commons Attribution-NonCommercial 4.0 International.
+https://creativecommons.org/licenses/by-nc/4.0/
+The full CC BY-NC 4.0 text is supplied in licenses/CC-BY-NC-4.0.txt.
+The quoted upstream use restrictions also apply.
+COCO images retain their individual image licenses.
+
+License statement source:
+https://github.com/InternLM/InternLM-XComposer/blob/main/projects/ShareGPT4V/README.md
+Verified README blob: b53c8cca5e3ba2c55341b261f32c17694fc10188
+
+This data notice does not change the licenses of the benchmark source code.

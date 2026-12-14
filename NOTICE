@@ -1,0 +1,9 @@
+MMQuantBench
+Copyright 2026 MMQuantBench authors.
+
+Original benchmark scripts and runtime integration are provided under Apache-2.0.
+Vendored components retain their upstream terms; see THIRD_PARTY.md.
+
+Tongyi Qianwen is licensed under the Tongyi Qianwen LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+Legacy Qwen-VL source files and their adaptations are identified in THIRD_PARTY.md.
+Calibration text has separate terms; see licenses/ShareGPT4V-NOTICE.txt.

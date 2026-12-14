@@ -1,0 +1,11 @@
+{
+  "results": {
+    "videomme": {
+      "alias": "videomme",
+      "videomme_perception_score,none": 60.888888888888886,
+      "videomme_perception_score_stderr,none": "N/A",
+      "videomme_perception_score_stderr_clt,none": 0.009393288457912615,
+      "videomme_perception_score_stderr_clustered,none": 0.010083317052285823
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "entry": "run_benchmark.py",
+  "args": [
+    "--method",
+    "mquant",
+    "--model",
+    "qwen3_vl",
+    "--model-path",
+    "${MODEL_PATH}",
+    "--vit-method",
+    "smoothquant",
+    "--visual-w-bits",
+    "4",
+    "--visual-a-bits",
+    "8",
+    "--w-bits",
+    "4",
+    "--a-bits",
+    "8",
+    "--calibration-samples",
+    "128",
+    "--calib-num",
+    "256",
+    "--gpu",
+    "${GPU_IDS}",
+    "--tasks",
+    "textvqa_val,chartqa,mmbench_en_dev,gqa,mme,videomme",
+    "--output-dir",
+    "outputs/track3/smoothquant_mquant_w4"
+  ]
+}

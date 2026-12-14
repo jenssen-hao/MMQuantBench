@@ -1,0 +1,62 @@
+[
+  {
+    "paper_label": "Qwen3-VL-4B",
+    "backend": "qwen3_vl",
+    "checkpoint_directory": "Qwen3-VL-4B-Instruct",
+    "config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+    "architectures": [
+      "Qwen3VLForConditionalGeneration"
+    ],
+    "huggingface_id": "Qwen/Qwen3-VL-4B-Instruct"
+  },
+  {
+    "paper_label": "Qwen3-VL-8B",
+    "backend": "qwen3_vl",
+    "checkpoint_directory": "Qwen3-VL-8B-Instruct",
+    "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+    "architectures": [
+      "Qwen3VLForConditionalGeneration"
+    ],
+    "huggingface_id": "Qwen/Qwen3-VL-8B-Instruct"
+  },
+  {
+    "paper_label": "Qwen3-VL-32B",
+    "backend": "qwen3_vl",
+    "checkpoint_directory": "Qwen3-VL-32B-Instruct",
+    "config_sha256": "d2dd0c60d01b9e195d9447c52da61c7302d28828524914c044d9c6e1b81d0427",
+    "architectures": [
+      "Qwen3VLForConditionalGeneration"
+    ],
+    "huggingface_id": "Qwen/Qwen3-VL-32B-Instruct"
+  },
+  {
+    "paper_label": "InternVL3.5-4B",
+    "backend": "internvl3_5",
+    "checkpoint_directory": "InternVL3_5-4B-Instruct",
+    "config_sha256": "e6caafa67e776f07635197c68d3bad44f2d60a9415d3188cc284d64688a35c2c",
+    "architectures": [
+      "InternVLChatModel"
+    ],
+    "huggingface_id": "OpenGVLab/InternVL3_5-4B"
+  },
+  {
+    "paper_label": "InternVL3.5-8B",
+    "backend": "internvl3_5",
+    "checkpoint_directory": "InternVL3_5-8B-Instruct",
+    "config_sha256": "b445bab5ff636ac2d5b4a1fb81006dd5acd6de4c5050c81d73eaf55bda283244",
+    "architectures": [
+      "InternVLChatModel"
+    ],
+    "huggingface_id": "OpenGVLab/InternVL3_5-8B"
+  },
+  {
+    "paper_label": "InternVL3.5-14B",
+    "backend": "internvl3_5",
+    "checkpoint_directory": "InternVL3_5-14B-Instruct",
+    "config_sha256": "865386b305b34e3efb2360370ccab7bd438e551bfe94aa9e2d5a83a83795567d",
+    "architectures": [
+      "InternVLChatModel"
+    ],
+    "huggingface_id": "OpenGVLab/InternVL3_5-14B"
+  }
+]

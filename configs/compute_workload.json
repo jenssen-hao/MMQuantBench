@@ -1,0 +1,13 @@
+{
+  "task": "mvbench",
+  "media_relative_path": "star/Charades_v1_480/ZS9XR.mp4",
+  "max_frames": 32,
+  "prompt": "Question:What unusual action is the man next to the table tennis players performing? Option: (A) He is trying to catch the ping pong ball with his mouth. (B) He is tapping his own abdomen. (C) He is trying to balance a paddle on his nose. (D) He is hitting a ping pong ball with his elbow. Only give the best option.",
+  "vision_scopes": {
+    "gptq": "blocks",
+    "noisyquant": "blocks",
+    "smoothquant": "blocks",
+    "mquant": "blocks-plus-patch"
+  },
+  "flops": "2*m*n*k; attention counts use processor spatial/temporal grids; unquantized attention and mergers retained at BF16"
+}

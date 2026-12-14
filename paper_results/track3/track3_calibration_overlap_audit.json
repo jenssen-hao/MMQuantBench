@@ -1,0 +1,62 @@
+{
+  "source_tsv": "TextVQA_VAL.tsv",
+  "tsv_rows": 5000,
+  "tsv_index_set_equals_saved_eval_question_ids": true,
+  "selectors": {
+    "mquant_gptq_first128": {
+      "count": 128,
+      "question_id_overlap_with_saved_evaluation": 128,
+      "first_positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "last_positions": [
+        123,
+        124,
+        125,
+        126,
+        127
+      ]
+    },
+    "vit_gptq_smoothquant_noisyquant_linspace128": {
+      "count": 128,
+      "question_id_overlap_with_saved_evaluation": 128,
+      "first_positions": [
+        0,
+        39,
+        78,
+        118,
+        157
+      ],
+      "last_positions": [
+        4841,
+        4880,
+        4920,
+        4959,
+        4999
+      ]
+    },
+    "mquant_static_floor_linspace256": {
+      "count": 256,
+      "question_id_overlap_with_saved_evaluation": 256,
+      "first_positions": [
+        0,
+        19,
+        39,
+        58,
+        78
+      ],
+      "last_positions": [
+        4920,
+        4940,
+        4959,
+        4979,
+        4999
+      ]
+    }
+  },
+  "mquant_gptq_static_shared_rows": 7
+}
